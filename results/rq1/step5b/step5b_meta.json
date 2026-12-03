@@ -1,0 +1,405 @@
+{
+  "code": {
+    "commit": "dfb5291",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "file": "01_raw/tcga_brca/estimate/breast_cancer_RNAseqV2.txt",
+      "sha256": "df869da7b5e7b548cba20a710a2224473f11db8f304992e96a93ceeb8d2ad1b7"
+    }
+  ],
+  "estimate": {
+    "patients_with_score": 1093,
+    "rho_threshold": 0.3,
+    "genes_removed": 3825,
+    "genes_kept": 13118
+  },
+  "eligibility": {
+    "eligible": 178,
+    "of": 295,
+    "status": "provisional"
+  },
+  "variants": {
+    "primary": {
+      "n_lines": 397,
+      "n_genes": 5000,
+      "seconds": 37
+    },
+    "g2000": {
+      "n_lines": 397,
+      "n_genes": 2000,
+      "seconds": 23
+    },
+    "gall": {
+      "n_lines": 397,
+      "n_genes": 16943,
+      "seconds": 28
+    },
+    "estimate": {
+      "n_lines": 397,
+      "n_genes": 5000,
+      "seconds": 30
+    },
+    "sub80_r0": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 21
+    },
+    "sub80_r1": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 21
+    },
+    "sub80_r2": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 22
+    },
+    "sub80_r3": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 25
+    },
+    "sub80_r4": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 30
+    },
+    "sub80_r5": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 22
+    },
+    "sub80_r6": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 18
+    },
+    "sub80_r7": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 22
+    },
+    "sub80_r8": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 21
+    },
+    "sub80_r9": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 18
+    },
+    "sub80_r10": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 32
+    },
+    "sub80_r11": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 25
+    },
+    "sub80_r12": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 18
+    },
+    "sub80_r13": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 20
+    },
+    "sub80_r14": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 23
+    },
+    "sub80_r15": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 22
+    },
+    "sub80_r16": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 23
+    },
+    "sub80_r17": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 19
+    },
+    "sub80_r18": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 21
+    },
+    "sub80_r19": {
+      "n_lines": 318,
+      "n_genes": 5000,
+      "seconds": 18
+    }
+  },
+  "primary_reproduces_step4": {
+    "knn_LN_IC50": {
+      "min_spearman_vs_step4": 0.99942,
+      "max_abs_diff": 0.66116
+    },
+    "knn_AUC": {
+      "min_spearman_vs_step4": 0.99915,
+      "max_abs_diff": 0.05946
+    },
+    "ridge_LN_IC50": {
+      "min_spearman_vs_step4": 1.0,
+      "max_abs_diff": 0.00011
+    },
+    "ridge_AUC": {
+      "min_spearman_vs_step4": 0.86659,
+      "max_abs_diff": 1e-05
+    }
+  },
+  "summary": {
+    "estimate | knn | AUC | raw": {
+      "median_spearman_all": 0.533,
+      "median_spearman_eligible": 0.548,
+      "median_top10_overlap_all": 0.4,
+      "drugs_spearman_below_0.8_all": 295
+    },
+    "estimate | knn | AUC | residual": {
+      "median_spearman_all": 0.539,
+      "median_spearman_eligible": 0.552,
+      "median_top10_overlap_all": 0.382,
+      "drugs_spearman_below_0.8_all": 295
+    },
+    "estimate | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.565,
+      "median_spearman_eligible": 0.563,
+      "median_top10_overlap_all": 0.418,
+      "drugs_spearman_below_0.8_all": 295
+    },
+    "estimate | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.515,
+      "median_spearman_eligible": 0.542,
+      "median_top10_overlap_all": 0.364,
+      "drugs_spearman_below_0.8_all": 295
+    },
+    "estimate | ridge | AUC | raw": {
+      "median_spearman_all": 0.805,
+      "median_spearman_eligible": 0.794,
+      "median_top10_overlap_all": 0.6,
+      "drugs_spearman_below_0.8_all": 146
+    },
+    "estimate | ridge | AUC | residual": {
+      "median_spearman_all": 0.818,
+      "median_spearman_eligible": 0.83,
+      "median_top10_overlap_all": 0.6,
+      "drugs_spearman_below_0.8_all": 127
+    },
+    "estimate | ridge | LN_IC50 | raw": {
+      "median_spearman_all": 0.819,
+      "median_spearman_eligible": 0.811,
+      "median_top10_overlap_all": 0.664,
+      "drugs_spearman_below_0.8_all": 118
+    },
+    "estimate | ridge | LN_IC50 | residual": {
+      "median_spearman_all": 0.831,
+      "median_spearman_eligible": 0.847,
+      "median_top10_overlap_all": 0.636,
+      "drugs_spearman_below_0.8_all": 102
+    },
+    "g2000 | knn | AUC | raw": {
+      "median_spearman_all": 0.819,
+      "median_spearman_eligible": 0.844,
+      "median_top10_overlap_all": 0.573,
+      "drugs_spearman_below_0.8_all": 130
+    },
+    "g2000 | knn | AUC | residual": {
+      "median_spearman_all": 0.808,
+      "median_spearman_eligible": 0.829,
+      "median_top10_overlap_all": 0.573,
+      "drugs_spearman_below_0.8_all": 137
+    },
+    "g2000 | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.862,
+      "median_spearman_eligible": 0.864,
+      "median_top10_overlap_all": 0.6,
+      "drugs_spearman_below_0.8_all": 28
+    },
+    "g2000 | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.759,
+      "median_spearman_eligible": 0.782,
+      "median_top10_overlap_all": 0.518,
+      "drugs_spearman_below_0.8_all": 204
+    },
+    "g2000 | ridge | AUC | raw": {
+      "median_spearman_all": 0.926,
+      "median_spearman_eligible": 0.916,
+      "median_top10_overlap_all": 0.755,
+      "drugs_spearman_below_0.8_all": 17
+    },
+    "g2000 | ridge | AUC | residual": {
+      "median_spearman_all": 0.921,
+      "median_spearman_eligible": 0.904,
+      "median_top10_overlap_all": 0.745,
+      "drugs_spearman_below_0.8_all": 20
+    },
+    "g2000 | ridge | LN_IC50 | raw": {
+      "median_spearman_all": 0.932,
+      "median_spearman_eligible": 0.928,
+      "median_top10_overlap_all": 0.809,
+      "drugs_spearman_below_0.8_all": 2
+    },
+    "g2000 | ridge | LN_IC50 | residual": {
+      "median_spearman_all": 0.889,
+      "median_spearman_eligible": 0.887,
+      "median_top10_overlap_all": 0.7,
+      "drugs_spearman_below_0.8_all": 29
+    },
+    "gall | knn | AUC | raw": {
+      "median_spearman_all": 0.598,
+      "median_spearman_eligible": 0.633,
+      "median_top10_overlap_all": 0.418,
+      "drugs_spearman_below_0.8_all": 294
+    },
+    "gall | knn | AUC | residual": {
+      "median_spearman_all": 0.589,
+      "median_spearman_eligible": 0.624,
+      "median_top10_overlap_all": 0.4,
+      "drugs_spearman_below_0.8_all": 295
+    },
+    "gall | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.664,
+      "median_spearman_eligible": 0.662,
+      "median_top10_overlap_all": 0.491,
+      "drugs_spearman_below_0.8_all": 294
+    },
+    "gall | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.53,
+      "median_spearman_eligible": 0.586,
+      "median_top10_overlap_all": 0.364,
+      "drugs_spearman_below_0.8_all": 294
+    },
+    "gall | ridge | AUC | raw": {
+      "median_spearman_all": 0.849,
+      "median_spearman_eligible": 0.848,
+      "median_top10_overlap_all": 0.645,
+      "drugs_spearman_below_0.8_all": 73
+    },
+    "gall | ridge | AUC | residual": {
+      "median_spearman_all": 0.847,
+      "median_spearman_eligible": 0.839,
+      "median_top10_overlap_all": 0.645,
+      "drugs_spearman_below_0.8_all": 72
+    },
+    "gall | ridge | LN_IC50 | raw": {
+      "median_spearman_all": 0.874,
+      "median_spearman_eligible": 0.861,
+      "median_top10_overlap_all": 0.736,
+      "drugs_spearman_below_0.8_all": 30
+    },
+    "gall | ridge | LN_IC50 | residual": {
+      "median_spearman_all": 0.829,
+      "median_spearman_eligible": 0.839,
+      "median_top10_overlap_all": 0.627,
+      "drugs_spearman_below_0.8_all": 99
+    },
+    "k20 | knn | AUC | raw": {
+      "median_spearman_all": 0.869,
+      "median_spearman_eligible": 0.886,
+      "median_top10_overlap_all": 0.627,
+      "drugs_spearman_below_0.8_all": 63
+    },
+    "k20 | knn | AUC | residual": {
+      "median_spearman_all": 0.861,
+      "median_spearman_eligible": 0.875,
+      "median_top10_overlap_all": 0.618,
+      "drugs_spearman_below_0.8_all": 68
+    },
+    "k20 | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.9,
+      "median_spearman_eligible": 0.899,
+      "median_top10_overlap_all": 0.691,
+      "drugs_spearman_below_0.8_all": 6
+    },
+    "k20 | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.81,
+      "median_spearman_eligible": 0.846,
+      "median_top10_overlap_all": 0.573,
+      "drugs_spearman_below_0.8_all": 132
+    },
+    "k5 | knn | AUC | raw": {
+      "median_spearman_all": 0.822,
+      "median_spearman_eligible": 0.853,
+      "median_top10_overlap_all": 0.609,
+      "drugs_spearman_below_0.8_all": 111
+    },
+    "k5 | knn | AUC | residual": {
+      "median_spearman_all": 0.822,
+      "median_spearman_eligible": 0.841,
+      "median_top10_overlap_all": 0.591,
+      "drugs_spearman_below_0.8_all": 117
+    },
+    "k5 | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.87,
+      "median_spearman_eligible": 0.876,
+      "median_top10_overlap_all": 0.645,
+      "drugs_spearman_below_0.8_all": 19
+    },
+    "k5 | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.783,
+      "median_spearman_eligible": 0.822,
+      "median_top10_overlap_all": 0.536,
+      "drugs_spearman_below_0.8_all": 166
+    },
+    "sub80 | knn | AUC | raw": {
+      "median_spearman_all": 0.896,
+      "median_spearman_eligible": 0.91,
+      "median_top10_overlap_all": 0.718,
+      "drugs_spearman_below_0.8_all": 21
+    },
+    "sub80 | knn | AUC | residual": {
+      "median_spearman_all": 0.894,
+      "median_spearman_eligible": 0.905,
+      "median_top10_overlap_all": 0.705,
+      "drugs_spearman_below_0.8_all": 26
+    },
+    "sub80 | knn | LN_IC50 | raw": {
+      "median_spearman_all": 0.923,
+      "median_spearman_eligible": 0.924,
+      "median_top10_overlap_all": 0.759,
+      "drugs_spearman_below_0.8_all": 1
+    },
+    "sub80 | knn | LN_IC50 | residual": {
+      "median_spearman_all": 0.855,
+      "median_spearman_eligible": 0.883,
+      "median_top10_overlap_all": 0.641,
+      "drugs_spearman_below_0.8_all": 37
+    },
+    "sub80 | ridge | AUC | raw": {
+      "median_spearman_all": 0.939,
+      "median_spearman_eligible": 0.939,
+      "median_top10_overlap_all": 0.782,
+      "drugs_spearman_below_0.8_all": 8
+    },
+    "sub80 | ridge | AUC | residual": {
+      "median_spearman_all": 0.935,
+      "median_spearman_eligible": 0.934,
+      "median_top10_overlap_all": 0.773,
+      "drugs_spearman_below_0.8_all": 8
+    },
+    "sub80 | ridge | LN_IC50 | raw": {
+      "median_spearman_all": 0.946,
+      "median_spearman_eligible": 0.944,
+      "median_top10_overlap_all": 0.827,
+      "drugs_spearman_below_0.8_all": 2
+    },
+    "sub80 | ridge | LN_IC50 | residual": {
+      "median_spearman_all": 0.909,
+      "median_spearman_eligible": 0.919,
+      "median_top10_overlap_all": 0.727,
+      "drugs_spearman_below_0.8_all": 11
+    }
+  }
+}

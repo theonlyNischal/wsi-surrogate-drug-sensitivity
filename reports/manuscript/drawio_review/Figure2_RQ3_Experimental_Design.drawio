@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="Figure_2_RQ3_experimental_design" name="Figure 2 RQ3 experimental design">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="5" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="718" pageHeight="321" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="bg" value="Background" parent="0" />
+        <mxCell id="1" value="Figure" parent="0" />
+        <mxCell id="sh_tr" value="training patients (the four other folds)" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="94.49" y="9.83" width="309.92" height="15.12" as="geometry" />
+        </mxCell>
+        <mxCell id="sh_te" value="test patients of fold &lt;i&gt;k&lt;/i&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="411.97" y="9.83" width="204.09" height="15.12" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_tr" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#4D4C49;strokeWidth=0.7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="94.49" y="26.46" as="sourcePoint" />
+            <mxPoint x="404.41" y="26.46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule_te" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#4D4C49;strokeWidth=0.7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="411.97" y="26.46" as="sourcePoint" />
+            <mxPoint x="616.06" y="26.46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="col0" value="&lt;b&gt;Common set&lt;/b&gt;&lt;br&gt;&lt;font color='#4D4C49'&gt;628–632&lt;/font&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="94.49" y="36.28" width="102.05" height="30.24" as="geometry" />
+        </mxCell>
+        <mxCell id="col1" value="&lt;b&gt;Extra&lt;/b&gt;&lt;br&gt;&lt;font color='#4D4C49'&gt;103–107&lt;/font&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="200.31" y="36.28" width="102.05" height="30.24" as="geometry" />
+        </mxCell>
+        <mxCell id="col2" value="&lt;b&gt;In no pool&lt;/b&gt;&lt;br&gt;&lt;font color='#4D4C49'&gt;102–111&lt;/font&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="306.14" y="36.28" width="102.05" height="30.24" as="geometry" />
+        </mxCell>
+        <mxCell id="col3" value="&lt;b&gt;Half A&lt;/b&gt;&lt;br&gt;&lt;font color='#4D4C49'&gt;103–107&lt;/font&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="411.97" y="36.28" width="102.05" height="30.24" as="geometry" />
+        </mxCell>
+        <mxCell id="col4" value="&lt;b&gt;Half B&lt;/b&gt;&lt;br&gt;&lt;font color='#4D4C49'&gt;103–108&lt;/font&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="517.8" y="36.28" width="102.05" height="30.24" as="geometry" />
+        </mxCell>
+        <mxCell id="colPool" value="&lt;b&gt;Pool size&lt;/b&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="619.84" y="43.84" width="52.91" height="15.12" as="geometry" />
+        </mxCell>
+        <mxCell id="row_dis" value="" style="group;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="11.34" y="73.7" width="668.98" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="mk2_dis" value="" style="shape=ellipse;html=1;fillColor=#EB6834;strokeColor=none;aspect=fixed;" vertex="1" parent="row_dis">
+          <mxGeometry x="64.25" y="12.85" width="8.31" height="8.31" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_dis" value="&lt;b&gt;Disjoint&lt;/b&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#EB6834;align=right;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_dis">
+          <mxGeometry x="0.0" y="0.0" width="60.47" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dis0" value="in pool, own RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#EB6834;strokeWidth=0.8;fillColor=#FBDED2;align=center;verticalAlign=middle;spacing=3;arcSize=8;" vertex="1" parent="row_dis">
+          <mxGeometry x="83.15" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dis1" value="in pool, own RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#EB6834;strokeWidth=0.8;fillColor=#FBDED2;align=center;verticalAlign=middle;spacing=3;arcSize=8;" vertex="1" parent="row_dis">
+          <mxGeometry x="188.98" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dis2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_dis">
+          <mxGeometry x="294.8" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dis3" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_dis">
+          <mxGeometry x="400.63" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dis4" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_dis">
+          <mxGeometry x="506.46" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="n_dis" value="735" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_dis">
+          <mxGeometry x="608.5" y="0.0" width="52.91" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="row_exp" value="" style="group;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="11.34" y="115.28" width="668.98" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="mk2_exp" value="" style="shape=rect;html=1;fillColor=#2A78D6;strokeColor=none;aspect=fixed;" vertex="1" parent="row_exp">
+          <mxGeometry x="64.25" y="12.85" width="8.31" height="8.31" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_exp" value="&lt;b&gt;Exposed&lt;/b&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#2A78D6;align=right;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_exp">
+          <mxGeometry x="0.0" y="0.0" width="60.47" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exp0" value="in pool, own RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#2A78D6;strokeWidth=0.8;fillColor=#D0E1F6;align=center;verticalAlign=middle;spacing=3;arcSize=8;" vertex="1" parent="row_exp">
+          <mxGeometry x="83.15" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exp1" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_exp">
+          <mxGeometry x="188.98" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exp2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_exp">
+          <mxGeometry x="294.8" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exp3" value="in pool, own RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#2A78D6;strokeWidth=0.8;fillColor=#D0E1F6;align=center;verticalAlign=middle;spacing=3;arcSize=8;" vertex="1" parent="row_exp">
+          <mxGeometry x="400.63" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exp4" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_exp">
+          <mxGeometry x="506.46" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="n_exp" value="735" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_exp">
+          <mxGeometry x="608.5" y="0.0" width="52.91" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="row_shu" value="" style="group;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="11.34" y="156.85" width="668.98" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="mk2_shu" value="" style="triangle;direction=north;html=1;fillColor=#1BAF7A;strokeColor=none;" vertex="1" parent="row_shu">
+          <mxGeometry x="64.25" y="12.85" width="8.31" height="8.31" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_shu" value="&lt;b&gt;Shuffled&lt;/b&gt;" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1BAF7A;align=right;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_shu">
+          <mxGeometry x="0.0" y="0.0" width="60.47" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shu0" value="in pool, own RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#1BAF7A;strokeWidth=0.8;fillColor=#CDEDE2;align=center;verticalAlign=middle;spacing=3;arcSize=8;" vertex="1" parent="row_shu">
+          <mxGeometry x="83.15" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shu1" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_shu">
+          <mxGeometry x="188.98" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shu2" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_shu">
+          <mxGeometry x="294.8" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shu3" value="in pool, another&lt;br&gt;half-A patient's RNA" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;strokeColor=#1BAF7A;strokeWidth=0.8;fillColor=#CDEDE2;align=center;verticalAlign=middle;spacing=3;arcSize=8;shape=ext;double=1;whiteSpace=nowrap;spacing=0;" vertex="1" parent="row_shu">
+          <mxGeometry x="400.63" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shu4" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=8;dashed=1;dashPattern=3 2;" vertex="1" parent="row_shu">
+          <mxGeometry x="506.46" y="0.0" width="102.05" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="n_shu" value="735" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;align=center;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="row_shu">
+          <mxGeometry x="608.5" y="0.0" width="52.91" height="34.02" as="geometry" />
+        </mxCell>
+        <mxCell id="legend2" value="" style="group;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="94.49" y="198.43" width="302.36" height="32.13" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_own" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#4D4C49;strokeWidth=0.8;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=12;" vertex="1" parent="legend2">
+          <mxGeometry x="0.0" y="0.0" width="18.9" height="11.34" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_ownt" value="in this pool, own RNA" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="legend2">
+          <mxGeometry x="22.68" y="-0.76" width="113.39" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_der" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#4D4C49;strokeWidth=0.8;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=12;shape=ext;double=1;" vertex="1" parent="legend2">
+          <mxGeometry x="136.06" y="0.0" width="18.9" height="11.34" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_dert" value="in this pool, another patient's RNA" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="legend2">
+          <mxGeometry x="158.74" y="-0.76" width="151.18" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_non" value="" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=10;fontColor=#1A1A1A;strokeColor=#BDBCB8;strokeWidth=0.6;fillColor=#FFFFFF;align=center;verticalAlign=middle;spacing=3;arcSize=12;dashed=1;dashPattern=3 2;" vertex="1" parent="legend2">
+          <mxGeometry x="0.0" y="17.39" width="18.9" height="11.34" as="geometry" />
+        </mxCell>
+        <mxCell id="lg_nont" value="not in this pool (empty cell)" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="legend2">
+          <mxGeometry x="22.68" y="16.63" width="151.18" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="note_sc" value="all test patients of fold &lt;i&gt;k&lt;/i&gt; are scored under every arm;&lt;br&gt;half B never enters any pool" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#4D4C49;align=center;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="1">
+          <mxGeometry x="411.97" y="214.68" width="204.09" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="contrasts" value="" style="group;" vertex="1" parent="1" connectable="0">
+          <mxGeometry x="0.0" y="235.46" width="718.11" height="83.15" as="geometry" />
+        </mxCell>
+        <mxCell id="ct_h" value="&lt;b&gt;Contrasts&lt;/b&gt; (each a difference-in-differences, half A relative to half B):" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="0.0" y="0.0" width="453.54" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm0a" value="" style="shape=ellipse;html=1;fillColor=#EB6834;strokeColor=none;aspect=fixed;" vertex="1" parent="contrasts">
+          <mxGeometry x="1.13" y="19.84" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="cm0m" value="−" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="10.58" y="17.01" width="11.34" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm0b" value="" style="shape=rect;html=1;fillColor=#2A78D6;strokeColor=none;aspect=fixed;" vertex="1" parent="contrasts">
+          <mxGeometry x="18.9" y="19.84" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="ct0" value="&lt;b&gt;disjoint − exposed (primary)&lt;/b&gt;: the last &lt;i&gt;m&lt;/i&gt; places hold extra training patients vs. half A with its own RNA" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="30.99" y="17.01" width="680.31" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm1a" value="" style="triangle;direction=north;html=1;fillColor=#1BAF7A;strokeColor=none;" vertex="1" parent="contrasts">
+          <mxGeometry x="1.13" y="36.85" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="cm1m" value="−" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="10.58" y="34.02" width="11.34" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm1b" value="" style="shape=rect;html=1;fillColor=#2A78D6;strokeColor=none;aspect=fixed;" vertex="1" parent="contrasts">
+          <mxGeometry x="18.9" y="36.85" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="ct1" value="&lt;b&gt;shuffled − exposed&lt;/b&gt;: same patients, same slides, same RNA values; only the slide–RNA pairing of half A differs" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="30.99" y="34.02" width="680.31" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm2a" value="" style="shape=ellipse;html=1;fillColor=#EB6834;strokeColor=none;aspect=fixed;" vertex="1" parent="contrasts">
+          <mxGeometry x="1.13" y="53.86" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="cm2m" value="−" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="10.58" y="51.02" width="11.34" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="cm2b" value="" style="triangle;direction=north;html=1;fillColor=#1BAF7A;strokeColor=none;" vertex="1" parent="contrasts">
+          <mxGeometry x="18.9" y="53.86" width="7.56" height="7.56" as="geometry" />
+        </mxCell>
+        <mxCell id="ct2" value="&lt;b&gt;disjoint − shuffled&lt;/b&gt;: pool composition and mispaired half-A slides both differ (read in advance as close to 0)" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=middle;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="30.99" y="51.02" width="680.31" height="12.85" as="geometry" />
+        </mxCell>
+        <mxCell id="did" value="DiD(X − Y) = [MSE(X, half A) − MSE(Y, half A)] − [MSE(X, half B) − MSE(Y, half B)];&amp;nbsp; downstream ridge models are trained on the four other folds" style="text;html=1;whiteSpace=nowrap;fontFamily=Helvetica;fontSize=9.5;fontColor=#1A1A1A;align=left;verticalAlign=top;spacing=0;overflow=visible;" vertex="1" parent="contrasts">
+          <mxGeometry x="0.0" y="69.17" width="718.11" height="12.85" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

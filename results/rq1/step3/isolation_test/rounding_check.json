@@ -1,0 +1,39 @@
+{
+  "screen": "gdsc2",
+  "code": {
+    "commit": "c7e3a63",
+    "dirty": false
+  },
+  "n_rows": 194672,
+  "B_rows_equal": true,
+  "B_pred_max_abs_diff": {
+    "true": 0.0,
+    "pred_mean": 0.0,
+    "pred_tissue": 0.0,
+    "pred_knn": 0.0,
+    "pred_ridge": 0.0
+  },
+  "A_full_vs_saved_metrics": {
+    "ridge_spearman": 4.981679697646513e-06,
+    "knn_spearman": 4.985718819405793e-06,
+    "tissue_spearman": 4.992975604911631e-06
+  },
+  "C_rounded_vs_savedpred_metrics": {
+    "ridge_spearman": 0.0,
+    "knn_spearman": 0.0,
+    "tissue_spearman": 0.0
+  },
+  "D_ridge_max_rounding_effect": 0.0011134790983305387,
+  "D_ridge_max_observed": 0.0011088872371900205,
+  "D_max_abs_mismatch": 4.981679697646513e-06,
+  "D_n_drugs_measures": 590,
+  "median_ridge_spearman_full": {
+    "AUC": 0.36194,
+    "LN_IC50": 0.30195
+  },
+  "median_ridge_spearman_rounded": {
+    "AUC": 0.36194,
+    "LN_IC50": 0.30195
+  },
+  "pass": true
+}

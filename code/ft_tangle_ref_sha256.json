@@ -1,0 +1,23 @@
+{
+  "repo": "https://github.com/mahmoodlab/TANGLE",
+  "commit": "266a756a2574e18baab0b56a6809b5b274d48f14",
+  "licence": "CC BY-NC-ND 4.0 (LICENSE.md); vendored read-only for parity tests, not redistributed",
+  "files": {
+    "core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core/dataset/dataset.py": "92c5a19b3217e8297c20eac913c0968ec71088569bd9e251013b96f4e0c2c3f3",
+    "core/downstream/downstream.py": "7de0df0f915027722ae68b89a69e733e89af6746ebb7534d54e968f5babe8ea0",
+    "core/loss/tangle_loss.py": "3327fda6dbdb945c9a764dcc702546ddd5ef87248b91a4b6b0d0102ea33b134e",
+    "core/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core/models/abmil.py": "d7e73746ec8b5620b4fb1c3e971d00f9bd0e7086eb694e89bed5920b6e81b7c7",
+    "core/models/mmssl.py": "11d3b2d69510af3d9b4460162f51c0bf7a7360ad786733c586d7d6ae96ed6c9d",
+    "core/models/transmil.py": "450e809fbea20ae54a7c259893a17a8b6516a13bb68ded796eb09c1ae66f3833",
+    "core/utils/learning.py": "150bb38d62f479cfcde8a4e9ecb13aabdd7de0cd1ab851ca12534bc4c8b49fe4",
+    "core/utils/process_args.py": "25ef68f0afdecf19b52882414cba14a132aee175232c50be258beb9733354784",
+    "extract_slide_embeddings_from_checkpoint.py": "c191994ceeb9178d482e59df91e0d0c55f05fe8e9d211a09ac180a8bb599057b",
+    "run_linear_probing.py": "60a5667620ddb98cbe62d658487483401fedbbd58698c3044ac3a81e7a417a42",
+    "train_tangle.py": "0dd59e406b133381afa6e641db36dd93bbd63c04b220c55307841dda121ee5e0",
+    "train_tangle_pancancer.py": "fb03fcaac3b14848f328c428bae60efdfb8c55e1916721cae72482b90563ef62",
+    "LICENSE.md": "e7e2efbb4575317076f44c8843579a017cb0718dbc4da4f72aff51ec8552ca80",
+    "README.md": "1957f0b481cbd55d48ede616ce833adf4b8faadf0b327d68e0edb46d3b3f2ea5"
+  }
+}

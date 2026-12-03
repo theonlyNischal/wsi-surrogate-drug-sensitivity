@@ -1,0 +1,138 @@
+{
+  "code": {
+    "commit": "434b479",
+    "dirty": false
+  },
+  "panel": "sanger",
+  "reference": "pancan",
+  "celligner_meta": {
+    "panel": "sanger",
+    "reference": "pancan",
+    "celligner_version": "1.1.0",
+    "params": {
+      "top_k_genes": 1000,
+      "cpca": {
+        "alpha_value": 1
+      },
+      "cpca_ncomp": 4,
+      "mnn": {
+        "k1": 5,
+        "k2": 50
+      },
+      "louvain": {
+        "resolution": 5
+      },
+      "neighbors": {
+        "n_neighbors": 20,
+        "n_pcs": 70
+      },
+      "method": "mnn_marioni"
+    },
+    "n_patients": 1097,
+    "n_lines": 397,
+    "gene_file": "Step 1 shared genes (no Ensembl biotype filter); genes with missing values in the pan-cancer matrix dropped",
+    "reference_tumours": 9874,
+    "reference_cancers": {
+      "breast invasive carcinoma": 1097,
+      "kidney clear cell carcinoma": 533,
+      "uterine corpus endometrioid carcinoma": 532,
+      "head & neck squamous cell carcinoma": 520,
+      "brain lower grade glioma": 516,
+      "lung adenocarcinoma": 515,
+      "thyroid carcinoma": 505,
+      "lung squamous cell carcinoma": 502,
+      "prostate adenocarcinoma": 497,
+      "colon adenocarcinoma": 452,
+      "stomach adenocarcinoma": 415,
+      "bladder urothelial carcinoma": 408,
+      "liver hepatocellular carcinoma": 371,
+      "cervical & endocervical cancer": 305,
+      "ovarian serous cystadenocarcinoma": 303,
+      "kidney papillary cell carcinoma": 290,
+      "sarcoma": 259,
+      "esophageal carcinoma": 184,
+      "pheochromocytoma & paraganglioma": 179,
+      "pancreatic adenocarcinoma": 178,
+      "acute myeloid leukemia": 173,
+      "rectum adenocarcinoma": 160,
+      "glioblastoma multiforme": 154,
+      "testicular germ cell tumor": 150,
+      "thymoma": 120,
+      "skin cutaneous melanoma": 103,
+      "mesothelioma": 87,
+      "uveal melanoma": 80,
+      "adrenocortical cancer": 79,
+      "kidney chromophobe": 66,
+      "uterine carcinosarcoma": 57,
+      "diffuse large B-cell lymphoma": 48,
+      "cholangiocarcinoma": 36
+    },
+    "genes_in": 16943,
+    "genes_dropped_constant": 0,
+    "genes_used": 13771,
+    "tumour_clusters": 50,
+    "cellline_clusters": 23,
+    "differential_genes_used_for_mnn": 1771,
+    "mnn_pairs": 1825,
+    "seconds": 568
+  },
+  "n_genes": 5000,
+  "scaling": "cell-line mean/SD applied to both datasets",
+  "targets_vs_primary": {
+    "knn | AUC | raw": {
+      "median_spearman": 0.191,
+      "median_top10_overlap": 0.164
+    },
+    "knn | AUC | residual": {
+      "median_spearman": 0.207,
+      "median_top10_overlap": 0.173
+    },
+    "knn | LN_IC50 | raw": {
+      "median_spearman": 0.278,
+      "median_top10_overlap": 0.191
+    },
+    "knn | LN_IC50 | residual": {
+      "median_spearman": 0.2,
+      "median_top10_overlap": 0.164
+    },
+    "ridge | AUC | raw": {
+      "median_spearman": 0.555,
+      "median_top10_overlap": 0.382
+    },
+    "ridge | AUC | residual": {
+      "median_spearman": 0.529,
+      "median_top10_overlap": 0.364
+    },
+    "ridge | LN_IC50 | raw": {
+      "median_spearman": 0.549,
+      "median_top10_overlap": 0.427
+    },
+    "ridge | LN_IC50 | residual": {
+      "median_spearman": 0.596,
+      "median_top10_overlap": 0.418
+    }
+  },
+  "best_match_sim_p5_p50_p95": {
+    "primary": [
+      0.127,
+      0.211,
+      0.354
+    ],
+    "celligner": [
+      0.34,
+      0.482,
+      0.563
+    ]
+  },
+  "offspace_fraction_celligner_p5_p50_p95": [
+    0.515,
+    0.618,
+    0.772
+  ],
+  "target_sd_over_line_sd_median": {
+    "knn LN_IC50": 0.169,
+    "knn AUC": 0.154,
+    "ridge LN_IC50": 0.17,
+    "ridge AUC": 0.131
+  }
+}

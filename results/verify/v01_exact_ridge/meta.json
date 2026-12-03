@@ -1,0 +1,274 @@
+{
+  "code": {
+    "commit": "3b2c7bc",
+    "dirty": false
+  },
+  "grid": {
+    "low": 0.1,
+    "high": 1000000.0,
+    "n": 29,
+    "spacing": "log10, step 0.25"
+  },
+  "cov_scale": 1000.0,
+  "alpha_summary": [
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "covariates": "_nopam50",
+      "reported_median": 3162.2776601683795,
+      "exact_median": 3162.2776601683795,
+      "same_alpha_share": 0.9932203389830508,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "covariates": "all",
+      "reported_median": 3162.2776601683795,
+      "exact_median": 3162.2776601683795,
+      "same_alpha_share": 0.9871186440677966,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "covariates": "_nopam50",
+      "reported_median": 3162.2776601683795,
+      "exact_median": 3162.2776601683795,
+      "same_alpha_share": 0.9898305084745763,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "covariates": "all",
+      "reported_median": 3162.2776601683795,
+      "exact_median": 3162.2776601683795,
+      "same_alpha_share": 0.9966101694915255,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "covariates": "_nopam50",
+      "reported_median": 1778.2794100389228,
+      "exact_median": 1778.2794100389228,
+      "same_alpha_share": 0.9884745762711864,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "covariates": "all",
+      "reported_median": 1778.2794100389228,
+      "exact_median": 1778.2794100389228,
+      "same_alpha_share": 0.9911864406779661,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "covariates": "_nopam50",
+      "reported_median": 1778.2794100389228,
+      "exact_median": 1778.2794100389228,
+      "same_alpha_share": 0.9932203389830508,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "covariates": "all",
+      "reported_median": 1778.2794100389228,
+      "exact_median": 1778.2794100389228,
+      "same_alpha_share": 0.9911864406779661,
+      "reported_at_max": 0.0,
+      "reported_at_min": 0.0,
+      "exact_at_max": 0.0,
+      "exact_at_min": 0.0
+    }
+  ],
+  "conditioning": [
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "fold": 0,
+      "cond_at_min_alpha": 9765146382.53937,
+      "cond_at_median_selected_alpha": 549135.5356872592,
+      "max_covariate_penalty": 0.0031622776601683794
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "fold": 1,
+      "cond_at_min_alpha": 9846670597.402477,
+      "cond_at_median_selected_alpha": 553719.9791893814,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "fold": 2,
+      "cond_at_min_alpha": 9969143146.58217,
+      "cond_at_median_selected_alpha": 560607.1167498963,
+      "max_covariate_penalty": 0.0031622776601683794
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "fold": 3,
+      "cond_at_min_alpha": 9781667693.842838,
+      "cond_at_median_selected_alpha": 550064.5972964866,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "LN_IC50",
+      "fold": 4,
+      "cond_at_min_alpha": 9865519863.499289,
+      "cond_at_median_selected_alpha": 554779.951316956,
+      "max_covariate_penalty": 0.0031622776601683794
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "fold": 0,
+      "cond_at_min_alpha": 9765146382.53937,
+      "cond_at_median_selected_alpha": 308802.04250616033,
+      "max_covariate_penalty": 0.01
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "fold": 1,
+      "cond_at_min_alpha": 9846670597.402477,
+      "cond_at_median_selected_alpha": 311380.064540404,
+      "max_covariate_penalty": 0.017782794100389226
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "fold": 2,
+      "cond_at_min_alpha": 9969143146.58217,
+      "cond_at_median_selected_alpha": 315252.98660295224,
+      "max_covariate_penalty": 0.01
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "fold": 3,
+      "cond_at_min_alpha": 9781667693.842838,
+      "cond_at_median_selected_alpha": 309324.4922426768,
+      "max_covariate_penalty": 0.01
+    },
+    {
+      "constructor": "knn",
+      "measure": "LN_IC50",
+      "fold": 4,
+      "cond_at_min_alpha": 9865519863.499289,
+      "cond_at_median_selected_alpha": 311976.13067128917,
+      "max_covariate_penalty": 0.01
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "fold": 0,
+      "cond_at_min_alpha": 9765146382.53937,
+      "cond_at_median_selected_alpha": 549135.5356872592,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "fold": 1,
+      "cond_at_min_alpha": 9846670597.402477,
+      "cond_at_median_selected_alpha": 553719.9791893814,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "fold": 2,
+      "cond_at_min_alpha": 9969143146.58217,
+      "cond_at_median_selected_alpha": 560607.1167498963,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "fold": 3,
+      "cond_at_min_alpha": 9781667693.842838,
+      "cond_at_median_selected_alpha": 550064.5972964866,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "ridge",
+      "measure": "AUC",
+      "fold": 4,
+      "cond_at_min_alpha": 9865519863.499289,
+      "cond_at_median_selected_alpha": 554779.951316956,
+      "max_covariate_penalty": 0.005623413251903491
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "fold": 0,
+      "cond_at_min_alpha": 9765146382.53937,
+      "cond_at_median_selected_alpha": 308802.04250616033,
+      "max_covariate_penalty": 0.03162277660168379
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "fold": 1,
+      "cond_at_min_alpha": 9846670597.402477,
+      "cond_at_median_selected_alpha": 175102.31579018204,
+      "max_covariate_penalty": 0.03162277660168379
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "fold": 2,
+      "cond_at_min_alpha": 9969143146.58217,
+      "cond_at_median_selected_alpha": 315252.98660295224,
+      "max_covariate_penalty": 0.017782794100389226
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "fold": 3,
+      "cond_at_min_alpha": 9781667693.842838,
+      "cond_at_median_selected_alpha": 309324.4922426768,
+      "max_covariate_penalty": 0.017782794100389226
+    },
+    {
+      "constructor": "knn",
+      "measure": "AUC",
+      "fold": 4,
+      "cond_at_min_alpha": 9865519863.499289,
+      "cond_at_median_selected_alpha": 311976.13067128917,
+      "max_covariate_penalty": 0.017782794100389226
+    }
+  ],
+  "runtime_s": 587
+}

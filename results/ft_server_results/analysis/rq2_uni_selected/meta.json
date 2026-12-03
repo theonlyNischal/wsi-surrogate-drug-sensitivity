@@ -1,0 +1,79 @@
+{
+  "code": {
+    "source": "git",
+    "commit": "fc38550253867cc8df28002c1217451900abd462",
+    "clean": true
+  },
+  "encoder": "uni",
+  "representation": "selected",
+  "programme": "FT RQ2 (disjoint)",
+  "runs": [
+    "uni_disjoint_f0_s1234",
+    "uni_disjoint_f1_s1234",
+    "uni_disjoint_f2_s1234",
+    "uni_disjoint_f3_s1234",
+    "uni_disjoint_f4_s1234",
+    "uni_disjoint_f0_s1235",
+    "uni_disjoint_f1_s1235",
+    "uni_disjoint_f2_s1235",
+    "uni_disjoint_f3_s1235",
+    "uni_disjoint_f4_s1235",
+    "uni_disjoint_f0_s1236",
+    "uni_disjoint_f1_s1236",
+    "uni_disjoint_f2_s1236",
+    "uni_disjoint_f3_s1236",
+    "uni_disjoint_f4_s1236"
+  ],
+  "n_patients": 1052,
+  "n_boot": 10000,
+  "seed": 42,
+  "random_stream": "one shared draw set per call, fresh default_rng(42), patients resampled with replacement (not stratified), shared across comparisons",
+  "embeddings_sha256": {
+    "uni_disjoint_f0_s1234": "7ab94fc99625643834d237be002478055f3e92adf360754cfde7a0497f5b433c",
+    "uni_disjoint_f1_s1234": "04aeda602d8ae1131105148e516b653ccb3618edc1f312fd3ee654e825ad0b04",
+    "uni_disjoint_f2_s1234": "a99ed45b0b1c312e5e879de64afdcc952ef9e0115f99de51c5a55655f30cb504",
+    "uni_disjoint_f3_s1234": "a27e49683afdf8180322c9bea3d9856ba528965bcc9d2606be90dabb18bc1581",
+    "uni_disjoint_f4_s1234": "28dd50b3020aecf59f1eb2ae2622091a7ba7b65c9ddc49ca0caf2444296c9886",
+    "uni_disjoint_f0_s1235": "3f2c86a770d4d6b5ac0e9a59da1eb698474aa2807dc312beb281e1cfe725f37d",
+    "uni_disjoint_f1_s1235": "86751adc9350d4167f49ef8082948427c04b05b53dc48f0834eec26d1a24457c",
+    "uni_disjoint_f2_s1235": "9be40789b1fde1a13866f9a1bbcd8e4b0f82d8f4b73eb0f8dbf58bf7f7fd6365",
+    "uni_disjoint_f3_s1235": "9e04ce21c30fc98bfc05569980f77417f62e3fbdb41d16d5b2d36a46111a335a",
+    "uni_disjoint_f4_s1235": "91ae113d009d14a22a694e66ab9e1a7bd3d59d84133b1b8f21c130a578b829c0",
+    "uni_disjoint_f0_s1236": "960f60394114785501fd4e3bc22e27f51078fd29a5f5ca0a97b12dd2fd35ceb1",
+    "uni_disjoint_f1_s1236": "670ea6ab269142c76a9490c924a22acb0f897f982d57cc7797742e2d7b6b51b2",
+    "uni_disjoint_f2_s1236": "9325c6fb19bc44806c40d5423d5859501ee246e36fc5be9a11b0e1a4faaaf16a",
+    "uni_disjoint_f3_s1236": "984916b853b5c2cdac6a3d00d959ebe995d900c3370b604609d15c894d956ba5",
+    "uni_disjoint_f4_s1236": "e1a9a3ad5ea19d17f1b494375fe7fb0402c3b0be46a76e2cb4b8aeb7952b0c71"
+  },
+  "primary": {
+    "dmse": 0.16796427936483885,
+    "ci95": [
+      0.13455522209253937,
+      0.20316496692380284
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178,
+    "pre_specified_reading": "gain persists without exposure (CI excludes 0)"
+  },
+  "released_checkpoint_reference_descriptive_only": {
+    "dmse": 0.30708,
+    "ci95": [
+      0.26977,
+      0.34523
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178
+  },
+  "historical_capped_disjoint_reference": {
+    "dmse": 0.1694,
+    "ci95": [
+      0.1338,
+      0.2037
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178,
+    "pre_specified_reading": "gain persists without exposure (CI excludes 0)"
+  },
+  "note": "released-vs-disjoint is not a causal estimate of exposure; FT vs historical differ in hardware, precision, sampling and tile coverage",
+  "runtime_s": 1916
+}

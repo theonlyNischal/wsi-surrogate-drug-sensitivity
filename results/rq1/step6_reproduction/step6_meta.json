@@ -1,0 +1,102 @@
+{
+  "code": {
+    "commit": "a5a4f6f",
+    "dirty": false
+  },
+  "paper_reported": {
+    "tcga_genes": 10705,
+    "gdsc_genes": 9823,
+    "shared_genes": 8022,
+    "rank1_rho_mean": 0.2525,
+    "missing_share": 0.018,
+    "cell_lines": 457
+  },
+  "inputs": [
+    {
+      "file": "01_raw/tcga_brca/expression_hiseqv2_raw/TCGA.BRCA.sampleMap_HiSeqV2.gz",
+      "sha256": "263bf67245cc4b9062676583c0ff0306f08471a26aafd5504037e1da22133746"
+    },
+    {
+      "file": "01_raw/annotation_gencode_v24lift37/gencode.v24lift37.annotation.gtf.gz",
+      "sha256": "07e4f73a72b6c06cd8ef60cf00d432d80abc2c4e5539c55153dbcf81f7da2664"
+    },
+    {
+      "file": "01_raw/housekeeping_eisenberg2013/HK_genes.txt",
+      "sha256": "df7aa10e635efb5b0df7dd607e5c11c91df2bdf3e321fb97c0c088ea96a60756"
+    },
+    {
+      "file": "01_raw/tcga_brca/estimate/breast_cancer_RNAseqV2.txt",
+      "sha256": "df869da7b5e7b548cba20a710a2224473f11db8f304992e96a93ceeb8d2ad1b7"
+    }
+  ],
+  "settings": {
+    "expr_min": 1.0,
+    "expr_frac": 0.5,
+    "tme_rho": 0.3,
+    "k": 10,
+    "rho_min": 0.15
+  },
+  "counts": {
+    "protein_coding_gencode_v24": 19969,
+    "housekeeping_list": 3804,
+    "patients": 1097,
+    "patients_with_estimate": 1093,
+    "cell_lines": 397,
+    "tcga_genes_in": 20530,
+    "gdsc_genes_in": 40875,
+    "tme_associated_genes": 4270
+  },
+  "variants": {
+    "none": {
+      "confounders_removed_from_pc": 0,
+      "tcga_genes_after_filters": 10868,
+      "gdsc_genes_after_filters": 11030,
+      "shared_genes": 8251,
+      "rank1_rho_mean": 0.2441,
+      "rank1_rho_quantiles": [
+        0.103,
+        0.234,
+        0.569
+      ],
+      "kept_neighbours_quantiles": [
+        1,
+        5,
+        10,
+        10,
+        10
+      ],
+      "patients_with_only_rank1": 74,
+      "missing_share_ln_ic50": 0.0202,
+      "spearman_vs_primary_knn_ln_ic50_median": 0.361,
+      "spearman_vs_primary_knn_auc_median": 0.31,
+      "spearman_vs_primary_ridge_ln_ic50_median": 0.388,
+      "spearman_vs_primary_ridge_auc_median": 0.31
+    },
+    "hk_eisenberg": {
+      "confounders_removed_from_pc": 3705,
+      "tcga_genes_after_filters": 7654,
+      "gdsc_genes_after_filters": 7539,
+      "shared_genes": 5233,
+      "rank1_rho_mean": 0.2341,
+      "rank1_rho_quantiles": [
+        0.107,
+        0.223,
+        0.544
+      ],
+      "kept_neighbours_quantiles": [
+        1,
+        4,
+        10,
+        10,
+        10
+      ],
+      "patients_with_only_rank1": 132,
+      "missing_share_ln_ic50": 0.0269,
+      "spearman_vs_primary_knn_ln_ic50_median": 0.409,
+      "spearman_vs_primary_knn_auc_median": 0.349,
+      "spearman_vs_primary_ridge_ln_ic50_median": 0.39,
+      "spearman_vs_primary_ridge_auc_median": 0.326
+    }
+  },
+  "hk_vs_none_ln_ic50_spearman_median": 0.828
+}

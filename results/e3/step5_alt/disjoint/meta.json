@@ -1,0 +1,33 @@
+{
+  "code": {
+    "commit": "38f413e",
+    "dirty": false
+  },
+  "representation": "disjoint",
+  "seeds": [
+    1234,
+    1235,
+    1236
+  ],
+  "n_patients": 1052,
+  "n_boot": 1000,
+  "seed": 42,
+  "primary": {
+    "dmse": 0.1694,
+    "ci95": [
+      0.1338,
+      0.2037
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178,
+    "pre_specified_reading": "gain persists without exposure (CI excludes 0)"
+  },
+  "released_checkpoint_reference": {
+    "dmse": 0.3071,
+    "ci95": [
+      0.2698,
+      0.3452
+    ]
+  },
+  "runtime_s": 166
+}

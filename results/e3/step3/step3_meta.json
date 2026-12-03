@@ -1,0 +1,155 @@
+{
+  "code": {
+    "commit": "f5ea93b",
+    "dirty": true
+  },
+  "n": {
+    "exposed": 868,
+    "unexposed": 184
+  },
+  "age_median": {
+    "exposed": 58.0,
+    "unexposed": 61.0
+  },
+  "sites": {
+    "n": 39,
+    "only_unexposed": 2,
+    "only_exposed": 15
+  },
+  "restriction": {
+    "all": {
+      "exposed": {
+        "n": 868,
+        "covariates": 0.2185,
+        "image_ridge_cv": 0.3915,
+        "image_ensemble": 0.4019,
+        "combined": 0.378
+      },
+      "unexposed": {
+        "n": 184,
+        "covariates": 0.1883,
+        "image_ridge_cv": 0.2704,
+        "image_ensemble": 0.2653,
+        "combined": 0.2911
+      }
+    },
+    "ductal_lobular": {
+      "exposed": {
+        "n": 829,
+        "covariates": 0.2228,
+        "image_ridge_cv": 0.3926,
+        "image_ensemble": 0.4046,
+        "combined": 0.3807
+      },
+      "unexposed": {
+        "n": 119,
+        "covariates": 0.1977,
+        "image_ridge_cv": 0.2937,
+        "image_ensemble": 0.2987,
+        "combined": 0.31
+      }
+    },
+    "ductal": {
+      "exposed": {
+        "n": 680,
+        "covariates": 0.2062,
+        "image_ridge_cv": 0.3745,
+        "image_ensemble": 0.377,
+        "combined": 0.3599
+      },
+      "unexposed": {
+        "n": 75,
+        "covariates": 0.2013,
+        "image_ridge_cv": 0.3064,
+        "image_ensemble": 0.3135,
+        "combined": 0.3159
+      }
+    },
+    "other_histology": {
+      "exposed": {
+        "n": 39,
+        "covariates": 0.1251,
+        "image_ridge_cv": 0.3522,
+        "image_ensemble": 0.3192,
+        "combined": 0.2966
+      },
+      "unexposed": {
+        "n": 65,
+        "covariates": 0.1629,
+        "image_ridge_cv": 0.2064,
+        "image_ensemble": 0.1859,
+        "combined": 0.2363
+      }
+    }
+  },
+  "matched_null": {
+    "n_draws": 1000,
+    "n_matched": 119,
+    "strata": "histology (ductal, lobular) x ER (positive, other) x stage (III-IV, other)",
+    "results": {
+      "covariates": {
+        "unexposed": 0.1977,
+        "matched_exposed_mean": 0.2394,
+        "matched_exposed_2.5_97.5": [
+          0.1655,
+          0.3072
+        ],
+        "frac_draws_at_or_below_unexposed": 0.125
+      },
+      "image_ridge_cv": {
+        "unexposed": 0.2937,
+        "matched_exposed_mean": 0.4023,
+        "matched_exposed_2.5_97.5": [
+          0.3401,
+          0.4617
+        ],
+        "frac_draws_at_or_below_unexposed": 0.001
+      },
+      "image_ensemble": {
+        "unexposed": 0.2987,
+        "matched_exposed_mean": 0.4185,
+        "matched_exposed_2.5_97.5": [
+          0.3483,
+          0.4864
+        ],
+        "frac_draws_at_or_below_unexposed": 0.0
+      },
+      "combined": {
+        "unexposed": 0.31,
+        "matched_exposed_mean": 0.3964,
+        "matched_exposed_2.5_97.5": [
+          0.3348,
+          0.4532
+        ],
+        "frac_draws_at_or_below_unexposed": 0.004
+      },
+      "image_ridge_cv_minus_covariates": {
+        "unexposed": 0.096,
+        "matched_exposed_mean": 0.1629,
+        "matched_exposed_2.5_97.5": [
+          0.0869,
+          0.2345
+        ],
+        "frac_draws_at_or_below_unexposed": 0.037
+      },
+      "image_ensemble_minus_covariates": {
+        "unexposed": 0.1011,
+        "matched_exposed_mean": 0.179,
+        "matched_exposed_2.5_97.5": [
+          0.1008,
+          0.254
+        ],
+        "frac_draws_at_or_below_unexposed": 0.026
+      },
+      "combined_minus_covariates": {
+        "unexposed": 0.1123,
+        "matched_exposed_mean": 0.1569,
+        "matched_exposed_2.5_97.5": [
+          0.1034,
+          0.2095
+        ],
+        "frac_draws_at_or_below_unexposed": 0.052
+      }
+    }
+  }
+}

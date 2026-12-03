@@ -1,0 +1,35 @@
+{
+  "code": {
+    "commit": "751a20a",
+    "dirty": false
+  },
+  "site_folds": {
+    "n_sites_label_patients": 40,
+    "n_sites_slide_patients": 39,
+    "sites_per_fold": [
+      7,
+      9,
+      8,
+      8,
+      8
+    ],
+    "patients_per_fold_slide": [
+      196,
+      216,
+      208,
+      215,
+      217
+    ],
+    "er_positive_share_per_fold": [
+      0.77,
+      0.694,
+      0.707,
+      0.702,
+      0.811
+    ]
+  },
+  "n_boot": 1000,
+  "seed": 42,
+  "min_site_patients": 20,
+  "runtime_s": 283
+}

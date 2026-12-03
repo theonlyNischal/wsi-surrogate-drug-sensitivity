@@ -1,0 +1,23 @@
+{
+  "expression_samples": 1218,
+  "expression_samples_by_type": {
+    "01": 1097,
+    "11": 114,
+    "06": 7
+  },
+  "primary_tumour_samples": 1097,
+  "patients_one_primary_sample": 1097,
+  "slide_files": 1124,
+  "slide_exclusions": {
+    "additional slide (fewer tiles)": 71,
+    "not primary tumour": 1
+  },
+  "patients_with_selected_slide": 1052,
+  "patients_in_clinical_matrix": 1097,
+  "patients_with_slide_and_er_pos_or_neg": 1002,
+  "patients_with_slide_and_pam50": 825,
+  "patients_with_slide_and_wxs": 929,
+  "patients_in_tangle_rna": 868,
+  "tissue_source_sites": 40,
+  "tissue_source_sites_with_slide": 39
+}

@@ -1,0 +1,57 @@
+{
+  "fold": 1,
+  "screen": "gdsc2",
+  "n_train": 317,
+  "n_test": 80,
+  "code": {
+    "commit": "7898d97",
+    "dirty": false
+  },
+  "fixed_training_side_diffs": {
+    "pred_mean": 0,
+    "pred_tissue": 0,
+    "pred_knn": 0,
+    "pred_ridge": 0,
+    "ridge_alpha": 0,
+    "knn_n_pos": 0,
+    "knn_eff_n": 0,
+    "knn_best_sim": 0,
+    "tissue_fallback_to_mean": 0,
+    "n_train_lines": 0
+  },
+  "fixed_true_changed": 39856,
+  "fixed_pass": true,
+  "control_training_side_diffs": {
+    "pred_mean": 39856,
+    "pred_tissue": 39856,
+    "pred_knn": 39856,
+    "pred_ridge": 39856,
+    "ridge_alpha": 21078,
+    "knn_n_pos": 0,
+    "knn_eff_n": 0,
+    "knn_best_sim": 0,
+    "tissue_fallback_to_mean": 0,
+    "n_train_lines": 0
+  },
+  "control_detects_leak": true,
+  "saved_rows_matched": true,
+  "saved_max_abs_diff": {
+    "true": 4.999883774781111e-06,
+    "pred_mean": 4.969141514757011e-06,
+    "pred_tissue": 4.999950158013355e-06,
+    "pred_knn": 4.999895652446629e-06,
+    "pred_ridge": 4.9998770889625455e-06
+  },
+  "saved_pass": true,
+  "metrics_max_abs_diff_per_drug": 0.0011088872371900205,
+  "median_ridge_spearman_saved": {
+    "AUC": 0.36194,
+    "LN_IC50": 0.30195
+  },
+  "median_ridge_spearman_recomputed": {
+    "AUC": 0.36194,
+    "LN_IC50": 0.30195
+  },
+  "metrics_pass": true,
+  "pass": true
+}

@@ -1,0 +1,57 @@
+site fold 0: targets built (27s)
+site fold 1: targets built (40s)
+site fold 2: targets built (52s)
+site fold 3: targets built (64s)
+site fold 4: targets built (76s)
+  released ridge LN_IC50 done; image median alpha per fold [1778.2794100389228, 1778.2794100389228, 1778.2794100389228, 1778.2794100389228, 1778.2794100389228]
+  released knn LN_IC50 done; image median alpha per fold [3162.2776601683795, 3162.2776601683795, 1778.2794100389228, 3162.2776601683795, 3162.2776601683795]
+  released ridge AUC done; image median alpha per fold [1778.2794100389228, 1778.2794100389228, 1778.2794100389228, 1778.2794100389228, 1778.2794100389228]
+  released knn AUC done; image median alpha per fold [3162.2776601683795, 3162.2776601683795, 3162.2776601683795, 3162.2776601683795, 3162.2776601683795]
+  meanpool_uni ridge LN_IC50 done; image median alpha per fold [1000.0, 1000.0, 1000.0, 1000.0, 1000.0]
+  meanpool_uni knn LN_IC50 done; image median alpha per fold [3162.2776601683795, 3162.2776601683795, 1778.2794100389228, 1778.2794100389228, 1778.2794100389228]
+  meanpool_uni ridge AUC done; image median alpha per fold [1778.2794100389228, 1000.0, 1778.2794100389228, 1000.0, 1000.0]
+  meanpool_uni knn AUC done; image median alpha per fold [3162.2776601683795, 3162.2776601683795, 3162.2776601683795, 3162.2776601683795, 3162.2776601683795]
+representation constructor measure    drugs patients  n_patients                comparison     dmse   ci_low  ci_high  share_boot_le_0  n_drugs  n_drugs_b_better
+      released       ridge LN_IC50 eligible      all        1052 covariates_minus_combined 0.302600 0.264940 0.340450              0.0      178               178
+      released         knn LN_IC50 eligible      all        1052 covariates_minus_combined 0.244560 0.212420 0.277090              0.0      178               178
+      released       ridge     AUC eligible      all        1052 covariates_minus_combined 0.306310 0.271990 0.341080              0.0      178               178
+      released         knn     AUC eligible      all        1052 covariates_minus_combined 0.217180 0.189210 0.244610              0.0      178               178
+  meanpool_uni       ridge LN_IC50 eligible      all        1052 covariates_minus_combined 0.103990 0.076607 0.131490              0.0      178               172
+  meanpool_uni         knn LN_IC50 eligible      all        1052 covariates_minus_combined 0.070276 0.047087 0.092947              0.0      178               166
+  meanpool_uni       ridge     AUC eligible      all        1052 covariates_minus_combined 0.099725 0.075783 0.123290              0.0      178               166
+  meanpool_uni         knn     AUC eligible      all        1052 covariates_minus_combined 0.059343 0.040814 0.077838              0.0      178               162
+{
+  "code": {
+    "commit": "751a20a",
+    "dirty": false
+  },
+  "site_folds": {
+    "n_sites_label_patients": 40,
+    "n_sites_slide_patients": 39,
+    "sites_per_fold": [
+      7,
+      9,
+      8,
+      8,
+      8
+    ],
+    "patients_per_fold_slide": [
+      196,
+      216,
+      208,
+      215,
+      217
+    ],
+    "er_positive_share_per_fold": [
+      0.77,
+      0.694,
+      0.707,
+      0.702,
+      0.811
+    ]
+  },
+  "n_boot": 1000,
+  "seed": 42,
+  "min_site_patients": 20,
+  "runtime_s": 283
+}

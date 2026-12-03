@@ -1,0 +1,15 @@
+  total sec: reference 2821.7 s, candidate 3445.6 s
+  total data_wait_sec: reference 741.6 s, candidate 863.5 s
+  train_log: 100 epochs, 700 values compared exactly (7 columns)
+  run_meta: selected_epoch 79 / 79; pin_memory reference not recorded (frozen trainer), candidate None; commit reference c78452ab3b49, candidate c78452ab3b49
+  embeddings.npy: float32 (1123, 1024), sha256 4ac67936edfb1f2e
+  embeddings_index.csv: byte-compared
+  model_best_rank.pt: 24 tensors compared
+  model_last_slide.pt: 14 tensors compared
+  sampling_stats.json: byte-compared
+  train_emb_last.npy: float32 (735, 1024), sha256 a38cbfd8469c0b32
+  train_emb_last_rows.csv: byte-compared
+  train_emb_selected.npy: float32 (735, 1024), sha256 a2e512dc0f996f47
+  train_emb_selected_rows.csv: byte-compared
+DIFF file sets differ: ['failure.json']
+COMPARE RESULT: DIFFERENT (1 differences)

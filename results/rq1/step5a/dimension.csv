@@ -1,0 +1,25 @@
+panel,measure,source,target,participation_ratio,pc1_share
+sanger,LN_IC50,cell lines (measured),raw,5.9159,0.4005
+sanger,LN_IC50,cell lines (measured),residual,52.1735,0.0730
+sanger,LN_IC50,patients (knn),raw,2.7147,0.5912
+sanger,LN_IC50,patients (knn),residual,11.5008,0.2138
+sanger,LN_IC50,patients (ridge),raw,3.0141,0.5533
+sanger,LN_IC50,patients (ridge),residual,9.5814,0.2392
+sanger,AUC,cell lines (measured),raw,23.7569,0.1630
+sanger,AUC,cell lines (measured),residual,32.0796,0.1374
+sanger,AUC,patients (knn),raw,6.6615,0.3431
+sanger,AUC,patients (knn),residual,7.0348,0.3331
+sanger,AUC,patients (ridge),raw,5.9169,0.3199
+sanger,AUC,patients (ridge),residual,6.4213,0.3100
+merged,LN_IC50,cell lines (measured),raw,5.6368,0.4128
+merged,LN_IC50,cell lines (measured),residual,55.2012,0.0739
+merged,LN_IC50,patients (knn),raw,2.5675,0.6065
+merged,LN_IC50,patients (knn),residual,9.8030,0.2711
+merged,LN_IC50,patients (ridge),raw,2.8571,0.5768
+merged,LN_IC50,patients (ridge),residual,12.3796,0.1900
+merged,AUC,cell lines (measured),raw,23.3043,0.1679
+merged,AUC,cell lines (measured),residual,32.6834,0.1404
+merged,AUC,patients (knn),raw,5.6772,0.3879
+merged,AUC,patients (knn),residual,7.0889,0.3346
+merged,AUC,patients (ridge),raw,7.2820,0.3070
+merged,AUC,patients (ridge),residual,7.7092,0.2941

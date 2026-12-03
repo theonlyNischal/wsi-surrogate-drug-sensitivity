@@ -1,0 +1,114 @@
+{
+  "code": {
+    "commit": "000e73f",
+    "dirty": false,
+    "note": "compute run; summary produced afterwards with --summarise at c32ba65 (DRUG_ID dtype fix); coverage recomputed with the same build()"
+  },
+  "summary_code": {
+    "commit": "c32ba65",
+    "dirty": false
+  },
+  "validation_median_spearman": {
+    "merged_breast_5fold | AUC | knn_all": {
+      "median": 0.114,
+      "eligible_median": 0.216,
+      "drugs": 295
+    },
+    "merged_breast_5fold | AUC | knn_breast": {
+      "median": 0.07,
+      "eligible_median": 0.132,
+      "drugs": 285
+    },
+    "merged_breast_5fold | AUC | ridge_all": {
+      "median": 0.229,
+      "eligible_median": 0.306,
+      "drugs": 295
+    },
+    "merged_breast_5fold | AUC | ridge_breast": {
+      "median": 0.005,
+      "eligible_median": 0.108,
+      "drugs": 285
+    },
+    "merged_breast_5fold | LN_IC50 | knn_all": {
+      "median": 0.222,
+      "eligible_median": 0.259,
+      "drugs": 295
+    },
+    "merged_breast_5fold | LN_IC50 | knn_breast": {
+      "median": 0.163,
+      "eligible_median": 0.202,
+      "drugs": 285
+    },
+    "merged_breast_5fold | LN_IC50 | ridge_all": {
+      "median": 0.343,
+      "eligible_median": 0.37,
+      "drugs": 295
+    },
+    "merged_breast_5fold | LN_IC50 | ridge_breast": {
+      "median": 0.143,
+      "eligible_median": 0.185,
+      "drugs": 285
+    },
+    "sanger_cv | AUC | knn_pearson": {
+      "median": 0.314,
+      "eligible_median": 0.386,
+      "drugs": 295
+    },
+    "sanger_cv | AUC | knn_spearman": {
+      "median": 0.312,
+      "eligible_median": 0.379,
+      "drugs": 295
+    },
+    "sanger_cv | LN_IC50 | knn_pearson": {
+      "median": 0.48,
+      "eligible_median": 0.482,
+      "drugs": 295
+    },
+    "sanger_cv | LN_IC50 | knn_spearman": {
+      "median": 0.473,
+      "eligible_median": 0.48,
+      "drugs": 295
+    }
+  },
+  "targets_vs_primary": {
+    "merged: breast-only vs all lines | knn | AUC": {
+      "median_spearman": 0.419,
+      "median_top10_overlap": 0.182
+    },
+    "merged: breast-only vs all lines | knn | LN_IC50": {
+      "median_spearman": 0.508,
+      "median_top10_overlap": 0.209
+    },
+    "merged: breast-only vs all lines | ridge | AUC": {
+      "median_spearman": 0.442,
+      "median_top10_overlap": 0.327
+    },
+    "merged: breast-only vs all lines | ridge | LN_IC50": {
+      "median_spearman": 0.574,
+      "median_top10_overlap": 0.445
+    },
+    "sanger: k-NN pearson vs spearman | knn | AUC": {
+      "median_spearman": 0.903,
+      "median_top10_overlap": 0.718
+    },
+    "sanger: k-NN pearson vs spearman | knn | LN_IC50": {
+      "median_spearman": 0.931,
+      "median_top10_overlap": 0.745
+    }
+  },
+  "coverage": {
+    "breast-only knn LN_IC50": 0.947,
+    "breast-only knn AUC": 0.947,
+    "breast-only ridge LN_IC50": 1.0,
+    "breast-only ridge AUC": 1.0,
+    "breast lines per drug (min/median/max)": [
+      5,
+      45,
+      51
+    ],
+    "knn drugs with any missing patient (breast-only)": {
+      "LN_IC50": 295,
+      "AUC": 295
+    }
+  }
+}

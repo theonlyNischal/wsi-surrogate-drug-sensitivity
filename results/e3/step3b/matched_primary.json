@@ -1,0 +1,11 @@
+{
+  "code": {
+    "commit": "efdde32",
+    "dirty": true
+  },
+  "n_draws": 1000,
+  "seed": 42,
+  "n_matched": 119,
+  "strata": "histology (ductal, lobular) x ER (positive, other) x stage (III-IV, other)",
+  "note": "Unrestricted exposed/unexposed scores verified against outputs/e3/step4/spearman.csv"
+}

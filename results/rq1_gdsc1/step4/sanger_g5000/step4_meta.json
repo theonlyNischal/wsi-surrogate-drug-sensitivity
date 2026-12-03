@@ -1,0 +1,218 @@
+{
+  "code": {
+    "commit": "b6e83a8",
+    "dirty": false
+  },
+  "panel": "sanger",
+  "settings": {
+    "k": 10,
+    "min_positive_neighbours": 3,
+    "n_genes": 5000,
+    "ridge_alpha_grid": [
+      10.0,
+      10000000.0,
+      25
+    ],
+    "distance": "Mahalanobis in the first 50 PCs of the cell lines"
+  },
+  "ridge_alpha_at_edge_share": 0.014925373134328358,
+  "cellline_distance_reference_in_sample": {
+    "p95": 9.807703128139565,
+    "p99": 11.83938147054057,
+    "max": 15.025548119105775
+  },
+  "versions": {
+    "fold0": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.082,
+        0.172,
+        0.212,
+        0.262,
+        0.53
+      ],
+      "patients_with_breast_best_match": 374,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.437
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.403
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.268
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.222
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0048
+    },
+    "fold1": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.08,
+        0.173,
+        0.212,
+        0.265,
+        0.531
+      ],
+      "patients_with_breast_best_match": 384,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.435
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.403
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.27
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.222
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0049
+    },
+    "fold2": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.087,
+        0.172,
+        0.211,
+        0.262,
+        0.53
+      ],
+      "patients_with_breast_best_match": 370,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.437
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.402
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.268
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.222
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0048
+    },
+    "fold3": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.085,
+        0.172,
+        0.211,
+        0.262,
+        0.53
+      ],
+      "patients_with_breast_best_match": 367,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.436
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.404
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.268
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.221
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0048
+    },
+    "fold4": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.084,
+        0.172,
+        0.211,
+        0.262,
+        0.53
+      ],
+      "patients_with_breast_best_match": 374,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.435
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.403
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.266
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.22
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0047
+    },
+    "transductive": {
+      "patients": 1097,
+      "best_match_sim_quantiles": [
+        0.084,
+        0.173,
+        0.212,
+        0.263,
+        0.53
+      ],
+      "patients_with_breast_best_match": 376,
+      "patients_distance_above_line_p99": 1,
+      "knn_median_eff_n": 9.91,
+      "knn_median_share_breast_neighbours": 0.0,
+      "knn_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.436
+      },
+      "knn_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.403
+      },
+      "ridge_ln_ic50": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.268
+      },
+      "ridge_auc": {
+        "coverage": 1.0,
+        "median_target_sd_over_line_sd": 0.221
+      },
+      "ridge_out_of_range_share_ln_ic50": 0.0,
+      "ridge_out_of_range_share_auc": 0.0048
+    }
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "code": {
+    "commit": "58b9a06",
+    "dirty": false
+  },
+  "alphas": [
+    0.01,
+    100000.0,
+    29
+  ],
+  "covariates": {
+    "er": {
+      "Positive": 807,
+      "Negative": 238,
+      "Unknown": 50,
+      "Indeterminate": 2
+    },
+    "pr": {
+      "Positive": 698,
+      "Negative": 344,
+      "Unknown": 51,
+      "Indeterminate": 4
+    },
+    "her2": {
+      "Negative": 843,
+      "Positive": 206,
+      "Unknown": 48
+    },
+    "pam50": {
+      "LumA": 421,
+      "Unknown": 253,
+      "LumB": 192,
+      "Basal": 141,
+      "Her2": 67,
+      "Normal": 23
+    },
+    "stage": {
+      "II": 621,
+      "III": 250,
+      "I": 182,
+      "Unknown": 24,
+      "IV": 20
+    },
+    "grade": {
+      "Unknown": 602,
+      "G2": 228,
+      "G3": 201,
+      "G1": 66
+    },
+    "her2_source": {
+      "IHC": 726,
+      "ISH": 229,
+      "nature2012": 94,
+      "unresolved": 48
+    },
+    "age_missing": 2,
+    "tmb_missing": 130,
+    "site_fold_sizes": [
+      220,
+      220,
+      219,
+      219,
+      219
+    ],
+    "site_fold_sites": [
+      7,
+      9,
+      8,
+      8,
+      8
+    ]
+  },
+  "summary": {
+    "merged | knn | AUC | raw | patient_cv": {
+      "median_r2_full": 0.05,
+      "iqr_r2_full": [
+        0.026,
+        0.078
+      ],
+      "drugs_r2_full_gt_0.1": 41,
+      "median_r2_no_pam50": 0.018,
+      "median_drop_without_er": 0.0009,
+      "median_drop_without_pr": -0.0011,
+      "median_drop_without_her2": -0.0001,
+      "median_drop_without_pam50": 0.0221,
+      "median_drop_without_stage": -0.0024,
+      "median_drop_without_age": 0.0031,
+      "median_drop_without_tmb": 0.0009
+    },
+    "merged | knn | AUC | raw | site_cv": {
+      "median_r2_full": 0.05,
+      "iqr_r2_full": [
+        0.025,
+        0.074
+      ],
+      "drugs_r2_full_gt_0.1": 39,
+      "median_r2_no_pam50": 0.018,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | knn | AUC | residual | patient_cv": {
+      "median_r2_full": 0.044,
+      "iqr_r2_full": [
+        0.023,
+        0.072
+      ],
+      "drugs_r2_full_gt_0.1": 39,
+      "median_r2_no_pam50": 0.017,
+      "median_drop_without_er": 0.0004,
+      "median_drop_without_pr": -0.0007,
+      "median_drop_without_her2": -0.0,
+      "median_drop_without_pam50": 0.0186,
+      "median_drop_without_stage": -0.0024,
+      "median_drop_without_age": 0.0014,
+      "median_drop_without_tmb": 0.0008
+    },
+    "merged | knn | AUC | residual | site_cv": {
+      "median_r2_full": 0.044,
+      "iqr_r2_full": [
+        0.021,
+        0.07
+      ],
+      "drugs_r2_full_gt_0.1": 39,
+      "median_r2_no_pam50": 0.017,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | knn | LN_IC50 | raw | patient_cv": {
+      "median_r2_full": 0.064,
+      "iqr_r2_full": [
+        0.039,
+        0.1
+      ],
+      "drugs_r2_full_gt_0.1": 99,
+      "median_r2_no_pam50": 0.038,
+      "median_drop_without_er": 0.0044,
+      "median_drop_without_pr": -0.0015,
+      "median_drop_without_her2": -0.0,
+      "median_drop_without_pam50": 0.0188,
+      "median_drop_without_stage": -0.0034,
+      "median_drop_without_age": 0.0058,
+      "median_drop_without_tmb": 0.0021
+    },
+    "merged | knn | LN_IC50 | raw | site_cv": {
+      "median_r2_full": 0.064,
+      "iqr_r2_full": [
+        0.039,
+        0.099
+      ],
+      "drugs_r2_full_gt_0.1": 96,
+      "median_r2_no_pam50": 0.036,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | knn | LN_IC50 | residual | patient_cv": {
+      "median_r2_full": 0.044,
+      "iqr_r2_full": [
+        0.023,
+        0.07
+      ],
+      "drugs_r2_full_gt_0.1": 30,
+      "median_r2_no_pam50": 0.018,
+      "median_drop_without_er": 0.0,
+      "median_drop_without_pr": -0.0004,
+      "median_drop_without_her2": 0.0,
+      "median_drop_without_pam50": 0.0191,
+      "median_drop_without_stage": -0.003,
+      "median_drop_without_age": 0.002,
+      "median_drop_without_tmb": 0.0004
+    },
+    "merged | knn | LN_IC50 | residual | site_cv": {
+      "median_r2_full": 0.044,
+      "iqr_r2_full": [
+        0.021,
+        0.067
+      ],
+      "drugs_r2_full_gt_0.1": 35,
+      "median_r2_no_pam50": 0.018,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | ridge | AUC | raw | patient_cv": {
+      "median_r2_full": 0.156,
+      "iqr_r2_full": [
+        0.104,
+        0.255
+      ],
+      "drugs_r2_full_gt_0.1": 307,
+      "median_r2_no_pam50": 0.074,
+      "median_drop_without_er": 0.0046,
+      "median_drop_without_pr": -0.0004,
+      "median_drop_without_her2": 0.0007,
+      "median_drop_without_pam50": 0.0699,
+      "median_drop_without_stage": -0.0016,
+      "median_drop_without_age": 0.0027,
+      "median_drop_without_tmb": 0.0016
+    },
+    "merged | ridge | AUC | raw | site_cv": {
+      "median_r2_full": 0.156,
+      "iqr_r2_full": [
+        0.099,
+        0.257
+      ],
+      "drugs_r2_full_gt_0.1": 300,
+      "median_r2_no_pam50": 0.073,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | ridge | AUC | residual | patient_cv": {
+      "median_r2_full": 0.165,
+      "iqr_r2_full": [
+        0.103,
+        0.252
+      ],
+      "drugs_r2_full_gt_0.1": 305,
+      "median_r2_no_pam50": 0.075,
+      "median_drop_without_er": 0.0027,
+      "median_drop_without_pr": -0.0005,
+      "median_drop_without_her2": 0.0,
+      "median_drop_without_pam50": 0.0777,
+      "median_drop_without_stage": -0.0012,
+      "median_drop_without_age": 0.0024,
+      "median_drop_without_tmb": 0.0016
+    },
+    "merged | ridge | AUC | residual | site_cv": {
+      "median_r2_full": 0.164,
+      "iqr_r2_full": [
+        0.102,
+        0.252
+      ],
+      "drugs_r2_full_gt_0.1": 303,
+      "median_r2_no_pam50": 0.072,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | ridge | LN_IC50 | raw | patient_cv": {
+      "median_r2_full": 0.216,
+      "iqr_r2_full": [
+        0.134,
+        0.325
+      ],
+      "drugs_r2_full_gt_0.1": 340,
+      "median_r2_no_pam50": 0.141,
+      "median_drop_without_er": 0.0104,
+      "median_drop_without_pr": 0.0002,
+      "median_drop_without_her2": 0.0003,
+      "median_drop_without_pam50": 0.0658,
+      "median_drop_without_stage": -0.0015,
+      "median_drop_without_age": 0.005,
+      "median_drop_without_tmb": 0.0025
+    },
+    "merged | ridge | LN_IC50 | raw | site_cv": {
+      "median_r2_full": 0.215,
+      "iqr_r2_full": [
+        0.126,
+        0.32
+      ],
+      "drugs_r2_full_gt_0.1": 336,
+      "median_r2_no_pam50": 0.136,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "merged | ridge | LN_IC50 | residual | patient_cv": {
+      "median_r2_full": 0.165,
+      "iqr_r2_full": [
+        0.103,
+        0.238
+      ],
+      "drugs_r2_full_gt_0.1": 307,
+      "median_r2_no_pam50": 0.072,
+      "median_drop_without_er": 0.0016,
+      "median_drop_without_pr": -0.0003,
+      "median_drop_without_her2": 0.0002,
+      "median_drop_without_pam50": 0.0788,
+      "median_drop_without_stage": -0.0015,
+      "median_drop_without_age": 0.0021,
+      "median_drop_without_tmb": 0.0008
+    },
+    "merged | ridge | LN_IC50 | residual | site_cv": {
+      "median_r2_full": 0.167,
+      "iqr_r2_full": [
+        0.099,
+        0.238
+      ],
+      "drugs_r2_full_gt_0.1": 300,
+      "median_r2_no_pam50": 0.071,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | knn | AUC | raw | patient_cv": {
+      "median_r2_full": 0.043,
+      "iqr_r2_full": [
+        0.022,
+        0.064
+      ],
+      "drugs_r2_full_gt_0.1": 24,
+      "median_r2_no_pam50": 0.015,
+      "median_drop_without_er": 0.0012,
+      "median_drop_without_pr": -0.001,
+      "median_drop_without_her2": 0.0,
+      "median_drop_without_pam50": 0.0211,
+      "median_drop_without_stage": -0.0009,
+      "median_drop_without_age": 0.0011,
+      "median_drop_without_tmb": 0.0005
+    },
+    "sanger | knn | AUC | raw | site_cv": {
+      "median_r2_full": 0.041,
+      "iqr_r2_full": [
+        0.02,
+        0.064
+      ],
+      "drugs_r2_full_gt_0.1": 20,
+      "median_r2_no_pam50": 0.015,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | knn | AUC | residual | patient_cv": {
+      "median_r2_full": 0.04,
+      "iqr_r2_full": [
+        0.021,
+        0.062
+      ],
+      "drugs_r2_full_gt_0.1": 27,
+      "median_r2_no_pam50": 0.014,
+      "median_drop_without_er": -0.0001,
+      "median_drop_without_pr": -0.0013,
+      "median_drop_without_her2": 0.0001,
+      "median_drop_without_pam50": 0.0204,
+      "median_drop_without_stage": -0.0012,
+      "median_drop_without_age": -0.0002,
+      "median_drop_without_tmb": 0.0007
+    },
+    "sanger | knn | AUC | residual | site_cv": {
+      "median_r2_full": 0.037,
+      "iqr_r2_full": [
+        0.018,
+        0.059
+      ],
+      "drugs_r2_full_gt_0.1": 21,
+      "median_r2_no_pam50": 0.014,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | knn | LN_IC50 | raw | patient_cv": {
+      "median_r2_full": 0.051,
+      "iqr_r2_full": [
+        0.028,
+        0.073
+      ],
+      "drugs_r2_full_gt_0.1": 35,
+      "median_r2_no_pam50": 0.024,
+      "median_drop_without_er": 0.0042,
+      "median_drop_without_pr": -0.0015,
+      "median_drop_without_her2": 0.0,
+      "median_drop_without_pam50": 0.0167,
+      "median_drop_without_stage": -0.0013,
+      "median_drop_without_age": 0.002,
+      "median_drop_without_tmb": 0.0016
+    },
+    "sanger | knn | LN_IC50 | raw | site_cv": {
+      "median_r2_full": 0.049,
+      "iqr_r2_full": [
+        0.027,
+        0.072
+      ],
+      "drugs_r2_full_gt_0.1": 32,
+      "median_r2_no_pam50": 0.023,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | knn | LN_IC50 | residual | patient_cv": {
+      "median_r2_full": 0.04,
+      "iqr_r2_full": [
+        0.02,
+        0.064
+      ],
+      "drugs_r2_full_gt_0.1": 22,
+      "median_r2_no_pam50": 0.012,
+      "median_drop_without_er": -0.0002,
+      "median_drop_without_pr": -0.0013,
+      "median_drop_without_her2": 0.0007,
+      "median_drop_without_pam50": 0.0212,
+      "median_drop_without_stage": -0.0014,
+      "median_drop_without_age": 0.0004,
+      "median_drop_without_tmb": 0.0004
+    },
+    "sanger | knn | LN_IC50 | residual | site_cv": {
+      "median_r2_full": 0.04,
+      "iqr_r2_full": [
+        0.018,
+        0.064
+      ],
+      "drugs_r2_full_gt_0.1": 20,
+      "median_r2_no_pam50": 0.014,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | ridge | AUC | raw | patient_cv": {
+      "median_r2_full": 0.14,
+      "iqr_r2_full": [
+        0.084,
+        0.212
+      ],
+      "drugs_r2_full_gt_0.1": 270,
+      "median_r2_no_pam50": 0.052,
+      "median_drop_without_er": 0.0045,
+      "median_drop_without_pr": -0.0005,
+      "median_drop_without_her2": -0.0001,
+      "median_drop_without_pam50": 0.0713,
+      "median_drop_without_stage": -0.0007,
+      "median_drop_without_age": 0.0024,
+      "median_drop_without_tmb": 0.0019
+    },
+    "sanger | ridge | AUC | raw | site_cv": {
+      "median_r2_full": 0.137,
+      "iqr_r2_full": [
+        0.083,
+        0.209
+      ],
+      "drugs_r2_full_gt_0.1": 261,
+      "median_r2_no_pam50": 0.049,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | ridge | AUC | residual | patient_cv": {
+      "median_r2_full": 0.144,
+      "iqr_r2_full": [
+        0.085,
+        0.218
+      ],
+      "drugs_r2_full_gt_0.1": 283,
+      "median_r2_no_pam50": 0.053,
+      "median_drop_without_er": 0.0018,
+      "median_drop_without_pr": -0.0003,
+      "median_drop_without_her2": 0.0002,
+      "median_drop_without_pam50": 0.0766,
+      "median_drop_without_stage": -0.0009,
+      "median_drop_without_age": 0.0025,
+      "median_drop_without_tmb": 0.0012
+    },
+    "sanger | ridge | AUC | residual | site_cv": {
+      "median_r2_full": 0.142,
+      "iqr_r2_full": [
+        0.082,
+        0.215
+      ],
+      "drugs_r2_full_gt_0.1": 278,
+      "median_r2_no_pam50": 0.052,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | ridge | LN_IC50 | raw | patient_cv": {
+      "median_r2_full": 0.177,
+      "iqr_r2_full": [
+        0.111,
+        0.259
+      ],
+      "drugs_r2_full_gt_0.1": 318,
+      "median_r2_no_pam50": 0.1,
+      "median_drop_without_er": 0.0091,
+      "median_drop_without_pr": -0.0002,
+      "median_drop_without_her2": 0.0006,
+      "median_drop_without_pam50": 0.0608,
+      "median_drop_without_stage": -0.0011,
+      "median_drop_without_age": 0.0039,
+      "median_drop_without_tmb": 0.0028
+    },
+    "sanger | ridge | LN_IC50 | raw | site_cv": {
+      "median_r2_full": 0.171,
+      "iqr_r2_full": [
+        0.107,
+        0.26
+      ],
+      "drugs_r2_full_gt_0.1": 312,
+      "median_r2_no_pam50": 0.095,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    },
+    "sanger | ridge | LN_IC50 | residual | patient_cv": {
+      "median_r2_full": 0.155,
+      "iqr_r2_full": [
+        0.086,
+        0.228
+      ],
+      "drugs_r2_full_gt_0.1": 279,
+      "median_r2_no_pam50": 0.054,
+      "median_drop_without_er": 0.0016,
+      "median_drop_without_pr": -0.0,
+      "median_drop_without_her2": 0.0002,
+      "median_drop_without_pam50": 0.083,
+      "median_drop_without_stage": -0.0008,
+      "median_drop_without_age": 0.0017,
+      "median_drop_without_tmb": 0.0005
+    },
+    "sanger | ridge | LN_IC50 | residual | site_cv": {
+      "median_r2_full": 0.153,
+      "iqr_r2_full": [
+        0.086,
+        0.226
+      ],
+      "drugs_r2_full_gt_0.1": 278,
+      "median_r2_no_pam50": 0.052,
+      "median_drop_without_er": NaN,
+      "median_drop_without_pr": NaN,
+      "median_drop_without_her2": NaN,
+      "median_drop_without_pam50": NaN,
+      "median_drop_without_stage": NaN,
+      "median_drop_without_age": NaN,
+      "median_drop_without_tmb": NaN
+    }
+  },
+  "grade_secondary": {
+    "graded_patients": 495,
+    "grade_counts": {
+      "G1": 66,
+      "G2": 228,
+      "G3": 201
+    },
+    "graded_vs_ungraded_p": {
+      "age": 0.4673,
+      "er": 0.0,
+      "pam50": 0.0,
+      "stage": 0.0,
+      "tss_code": 0.0
+    },
+    "summary": {
+      "merged | knn | AUC | raw": {
+        "median_r2_full": 0.036,
+        "median_r2_full_plus_grade": 0.034,
+        "median_gain_from_grade": -0.0002,
+        "drugs_gain_gt_0.02": 2,
+        "median_r2_grade_only": 0.002
+      },
+      "merged | knn | AUC | residual": {
+        "median_r2_full": 0.031,
+        "median_r2_full_plus_grade": 0.031,
+        "median_gain_from_grade": 0.0,
+        "drugs_gain_gt_0.02": 3,
+        "median_r2_grade_only": 0.002
+      },
+      "merged | knn | LN_IC50 | raw": {
+        "median_r2_full": 0.05,
+        "median_r2_full_plus_grade": 0.053,
+        "median_gain_from_grade": 0.0033,
+        "drugs_gain_gt_0.02": 6,
+        "median_r2_grade_only": 0.019
+      },
+      "merged | knn | LN_IC50 | residual": {
+        "median_r2_full": 0.029,
+        "median_r2_full_plus_grade": 0.03,
+        "median_gain_from_grade": -0.0002,
+        "drugs_gain_gt_0.02": 1,
+        "median_r2_grade_only": 0.001
+      },
+      "merged | ridge | AUC | raw": {
+        "median_r2_full": 0.148,
+        "median_r2_full_plus_grade": 0.153,
+        "median_gain_from_grade": 0.0048,
+        "drugs_gain_gt_0.02": 66,
+        "median_r2_grade_only": 0.036
+      },
+      "merged | ridge | AUC | residual": {
+        "median_r2_full": 0.146,
+        "median_r2_full_plus_grade": 0.155,
+        "median_gain_from_grade": 0.0046,
+        "drugs_gain_gt_0.02": 72,
+        "median_r2_grade_only": 0.039
+      },
+      "merged | ridge | LN_IC50 | raw": {
+        "median_r2_full": 0.205,
+        "median_r2_full_plus_grade": 0.217,
+        "median_gain_from_grade": 0.0119,
+        "drugs_gain_gt_0.02": 132,
+        "median_r2_grade_only": 0.102
+      },
+      "merged | ridge | LN_IC50 | residual": {
+        "median_r2_full": 0.149,
+        "median_r2_full_plus_grade": 0.155,
+        "median_gain_from_grade": 0.0031,
+        "drugs_gain_gt_0.02": 46,
+        "median_r2_grade_only": 0.032
+      },
+      "sanger | knn | AUC | raw": {
+        "median_r2_full": 0.032,
+        "median_r2_full_plus_grade": 0.034,
+        "median_gain_from_grade": 0.0,
+        "drugs_gain_gt_0.02": 9,
+        "median_r2_grade_only": 0.0
+      },
+      "sanger | knn | AUC | residual": {
+        "median_r2_full": 0.028,
+        "median_r2_full_plus_grade": 0.027,
+        "median_gain_from_grade": -0.0001,
+        "drugs_gain_gt_0.02": 10,
+        "median_r2_grade_only": 0.001
+      },
+      "sanger | knn | LN_IC50 | raw": {
+        "median_r2_full": 0.042,
+        "median_r2_full_plus_grade": 0.046,
+        "median_gain_from_grade": 0.0027,
+        "drugs_gain_gt_0.02": 16,
+        "median_r2_grade_only": 0.011
+      },
+      "sanger | knn | LN_IC50 | residual": {
+        "median_r2_full": 0.028,
+        "median_r2_full_plus_grade": 0.028,
+        "median_gain_from_grade": -0.0005,
+        "drugs_gain_gt_0.02": 4,
+        "median_r2_grade_only": 0.002
+      },
+      "sanger | ridge | AUC | raw": {
+        "median_r2_full": 0.126,
+        "median_r2_full_plus_grade": 0.133,
+        "median_gain_from_grade": 0.0055,
+        "drugs_gain_gt_0.02": 73,
+        "median_r2_grade_only": 0.033
+      },
+      "sanger | ridge | AUC | residual": {
+        "median_r2_full": 0.131,
+        "median_r2_full_plus_grade": 0.142,
+        "median_gain_from_grade": 0.0068,
+        "drugs_gain_gt_0.02": 89,
+        "median_r2_grade_only": 0.037
+      },
+      "sanger | ridge | LN_IC50 | raw": {
+        "median_r2_full": 0.172,
+        "median_r2_full_plus_grade": 0.187,
+        "median_gain_from_grade": 0.0117,
+        "drugs_gain_gt_0.02": 129,
+        "median_r2_grade_only": 0.078
+      },
+      "sanger | ridge | LN_IC50 | residual": {
+        "median_r2_full": 0.136,
+        "median_r2_full_plus_grade": 0.144,
+        "median_gain_from_grade": 0.0047,
+        "drugs_gain_gt_0.02": 66,
+        "median_r2_grade_only": 0.03
+      }
+    }
+  }
+}

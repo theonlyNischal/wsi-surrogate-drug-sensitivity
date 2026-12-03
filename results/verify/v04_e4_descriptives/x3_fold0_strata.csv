@@ -1,0 +1,8 @@
+representation,spearman: all fold-0 test,n: all fold-0 test,spearman: in released set,n: in released set,spearman: not in released set,n: not in released set,spearman: half A,n: half A,spearman: half B,n: half B
+released checkpoint,0.6818,215,0.708,181,0.523,34,0.6894,107,0.6694,108
+disjoint_s1234_minmax,0.5477,215,0.5441,181,0.5425,34,0.574,107,0.5164,108
+common_s1234_minmax,0.5318,215,0.5266,181,0.537,34,0.5575,107,0.5001,108
+exposed_s1234_minmax,0.5949,215,0.5913,181,0.5899,34,0.6652,107,0.5176,108
+disjoint_s1234,0.5226,215,0.5243,181,0.4951,34,0.5499,107,0.4905,108
+common_s1234,0.5196,215,0.5195,181,0.5014,34,0.5477,107,0.4868,108
+exposed_s1234,0.5396,215,0.5431,181,0.4984,34,0.5841,107,0.4896,108

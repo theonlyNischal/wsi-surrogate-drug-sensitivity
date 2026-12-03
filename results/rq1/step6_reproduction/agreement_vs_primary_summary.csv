@@ -1,0 +1,9 @@
+variant,measure,constructor,spearman,top10_complete,top10_as_5a
+hk_eisenberg,auc,knn,0.3494,0.2569,0.2545
+hk_eisenberg,auc,ridge,0.3266,0.2381,0.2455
+hk_eisenberg,ln_ic50,knn,0.4094,0.2909,0.2909
+hk_eisenberg,ln_ic50,ridge,0.3900,0.3000,0.3000
+none,auc,knn,0.3103,0.2364,0.2364
+none,auc,ridge,0.3103,0.2358,0.2364
+none,ln_ic50,knn,0.3611,0.2727,0.2727
+none,ln_ic50,ridge,0.3879,0.3000,0.3000

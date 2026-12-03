@@ -1,0 +1,12 @@
+{
+ "encoder": "uni2h",
+ "representation": "selected",
+ "rows": 75744,
+ "blocks": 360,
+ "captured": 360,
+ "G1_byte_identical_to_locked_patient_loss": true,
+ "G2_losses_from_captured_predictions_exact": true,
+ "G3_block_mapping_run_fold_arm_seed_patients_half": true,
+ "locked_patient_loss_sha256": "b411909fd177b2e6ee9e1092b762ca4a183feb3ee09ea6ff7c81ec0c5710e1b8",
+ "seconds": 80
+}

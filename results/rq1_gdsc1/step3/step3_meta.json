@@ -1,0 +1,257 @@
+{
+  "code": {
+    "commit": "d12fe7d",
+    "dirty": false
+  },
+  "response": "raw",
+  "settings": {
+    "n_genes": 5000,
+    "k": 10,
+    "min_positive_neighbours": 3,
+    "folds": 5,
+    "inner_folds": 5,
+    "seed": 42,
+    "ridge_alphas": [
+      10.0,
+      10000000.0,
+      25
+    ],
+    "preprocessing": "refit per split on training lines"
+  },
+  "designs": {
+    "sanger_cv": {
+      "AUC": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": 0.225,
+          "iqr_spearman": [
+            0.141,
+            0.31
+          ],
+          "drugs_spearman_gt_0.3": 110,
+          "median_r2_vs_mean": 0.015,
+          "drugs_beating_mean (r2>0)": 235,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.321,
+          "iqr_spearman": [
+            0.226,
+            0.419
+          ],
+          "drugs_spearman_gt_0.3": 231,
+          "median_r2_vs_mean": 0.093,
+          "drugs_beating_mean (r2>0)": 318,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.346,
+          "iqr_spearman": [
+            0.234,
+            0.439
+          ],
+          "drugs_spearman_gt_0.3": 249,
+          "median_r2_vs_mean": 0.135,
+          "drugs_beating_mean (r2>0)": 372,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 250,
+        "median_ridge_alpha_at_edge_share": 0.0
+      },
+      "LN_IC50": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": 0.279,
+          "iqr_spearman": [
+            0.178,
+            0.355
+          ],
+          "drugs_spearman_gt_0.3": 170,
+          "median_r2_vs_mean": 0.052,
+          "drugs_beating_mean (r2>0)": 290,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.37,
+          "iqr_spearman": [
+            0.285,
+            0.457
+          ],
+          "drugs_spearman_gt_0.3": 290,
+          "median_r2_vs_mean": 0.141,
+          "drugs_beating_mean (r2>0)": 363,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.407,
+          "iqr_spearman": [
+            0.329,
+            0.48
+          ],
+          "drugs_spearman_gt_0.3": 318,
+          "median_r2_vs_mean": 0.181,
+          "drugs_beating_mean (r2>0)": 396,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 311,
+        "median_ridge_alpha_at_edge_share": 0.0
+      }
+    },
+    "merged_cv": {
+      "AUC": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": 0.258,
+          "iqr_spearman": [
+            0.179,
+            0.329
+          ],
+          "drugs_spearman_gt_0.3": 137,
+          "median_r2_vs_mean": 0.066,
+          "drugs_beating_mean (r2>0)": 333,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.328,
+          "iqr_spearman": [
+            0.241,
+            0.417
+          ],
+          "drugs_spearman_gt_0.3": 246,
+          "median_r2_vs_mean": 0.106,
+          "drugs_beating_mean (r2>0)": 327,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.374,
+          "iqr_spearman": [
+            0.273,
+            0.459
+          ],
+          "drugs_spearman_gt_0.3": 276,
+          "median_r2_vs_mean": 0.168,
+          "drugs_beating_mean (r2>0)": 392,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 324,
+        "median_ridge_alpha_at_edge_share": 0.0
+      },
+      "LN_IC50": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": 0.305,
+          "iqr_spearman": [
+            0.245,
+            0.38
+          ],
+          "drugs_spearman_gt_0.3": 207,
+          "median_r2_vs_mean": 0.1,
+          "drugs_beating_mean (r2>0)": 374,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.391,
+          "iqr_spearman": [
+            0.322,
+            0.459
+          ],
+          "drugs_spearman_gt_0.3": 327,
+          "median_r2_vs_mean": 0.143,
+          "drugs_beating_mean (r2>0)": 382,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.446,
+          "iqr_spearman": [
+            0.384,
+            0.51
+          ],
+          "drugs_spearman_gt_0.3": 363,
+          "median_r2_vs_mean": 0.212,
+          "drugs_beating_mean (r2>0)": 401,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 379,
+        "median_ridge_alpha_at_edge_share": 0.0
+      }
+    },
+    "merged_breast": {
+      "AUC": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": NaN,
+          "iqr_spearman": [
+            NaN,
+            NaN
+          ],
+          "drugs_spearman_gt_0.3": 0,
+          "median_r2_vs_mean": 0.0,
+          "drugs_beating_mean (r2>0)": 0,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.144,
+          "iqr_spearman": [
+            -0.003,
+            0.294
+          ],
+          "drugs_spearman_gt_0.3": 98,
+          "median_r2_vs_mean": 0.034,
+          "drugs_beating_mean (r2>0)": 230,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.211,
+          "iqr_spearman": [
+            0.091,
+            0.357
+          ],
+          "drugs_spearman_gt_0.3": 136,
+          "median_r2_vs_mean": 0.07,
+          "drugs_beating_mean (r2>0)": 298,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 265,
+        "median_ridge_alpha_at_edge_share": 0.0
+      },
+      "LN_IC50": {
+        "drugs": 402,
+        "tissue": {
+          "median_spearman": NaN,
+          "iqr_spearman": [
+            NaN,
+            NaN
+          ],
+          "drugs_spearman_gt_0.3": 0,
+          "median_r2_vs_mean": 0.0,
+          "drugs_beating_mean (r2>0)": 0,
+          "median_coverage": 1.0
+        },
+        "knn": {
+          "median_spearman": 0.127,
+          "iqr_spearman": [
+            -0.018,
+            0.276
+          ],
+          "drugs_spearman_gt_0.3": 83,
+          "median_r2_vs_mean": 0.025,
+          "drugs_beating_mean (r2>0)": 219,
+          "median_coverage": 1.0
+        },
+        "ridge": {
+          "median_spearman": 0.259,
+          "iqr_spearman": [
+            0.133,
+            0.383
+          ],
+          "drugs_spearman_gt_0.3": 163,
+          "median_r2_vs_mean": 0.123,
+          "drugs_beating_mean (r2>0)": 321,
+          "median_coverage": 1.0
+        },
+        "ridge_better_spearman": 314,
+        "median_ridge_alpha_at_edge_share": 0.0
+      }
+    }
+  }
+}

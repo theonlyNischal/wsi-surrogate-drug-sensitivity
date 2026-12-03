@@ -1,0 +1,106 @@
+{
+ "T0 derangements = run_meta.perm_sha256 for all 30 shuffled runs": {
+  "pass": true,
+  "matched": 30
+ },
+ "T0 mapping direction: trainer sets rna[sub] = rna[sub[perm]] (partner of sub[i] is sub[perm[i]])": {
+  "pass": true
+ },
+ "T1 a[i,j] = 1/2 x (closeness gain to j - mean gain to the other half-A patients) / 178": {
+  "pass": true,
+  "max_abs": 9.43689570931383e-16
+ },
+ "T1 general + remainder = total": {
+  "pass": true,
+  "max_abs": 2.7755575615628914e-17
+ },
+ "T1 cosine matrix = direct computation": {
+  "pass": true,
+  "max_abs": 3.0531133177191805e-16
+ },
+ "T1 derangement sampler is uniform over the 9 derangements of 4 and has no fixed points": {
+  "pass": true,
+  "counts": [
+   2121,
+   2212,
+   2212,
+   2216,
+   2221,
+   2234,
+   2237,
+   2269,
+   2278
+  ]
+ },
+ "T8 class-matched null sampler: never self, same class as the actual partner, uniform": {
+  "pass": true
+ },
+ "T3 pure noise: rejection rate at 0.05 over 500 replicates (95% CI must include 0.05 or lie below it)": {
+  "pass": true,
+  "rate": 0.048,
+  "ci": [
+   0.03099316879350537,
+   0.07058079625732981
+  ],
+  "p_median": 0.4925
+ },
+ "T4 shrinkage towards the mean: rejection rate at 0.05 over 500 replicates (95% CI must include 0.05 or lie below it)": {
+  "pass": true,
+  "rate": 0.05,
+  "ci": [
+   0.03261518014933005,
+   0.07292762165047896
+  ],
+  "p_median": 0.5325
+ },
+ "T5 loss of own-patient information: rejection rate at 0.05 over 500 replicates (95% CI must include 0.05 or lie below it)": {
+  "pass": true,
+  "rate": 0.056,
+  "ci": [
+   0.037530444475022184,
+   0.0799213006043601
+  ],
+  "p_median": 0.52
+ },
+ "T2 planted partner alignment (lambda 0.05): detected at 0.05 in >= 90% of 200 replicates": {
+  "pass": true,
+  "power": 1.0
+ },
+ "T6 factor-only alignment: general part detected (>= 90%), remainder at nominal rate (CI includes 0.05 or below)": {
+  "pass": true,
+  "power_general": 1.0,
+  "remainder_rate": 0.045,
+  "ci": [
+   0.020780422227004353,
+   0.08370268807585404
+  ]
+ },
+ "T2b direction check: planted alignment is found with sub[perm[i]] and not with the reverse mapping": {
+  "pass": true,
+  "s_true": 0.048520503408441384,
+  "s_reverse": 0.00143246453815004
+ },
+ "T7 B1 recovers a planted within-patient slope (0.3 +- 0.05)": {
+  "pass": true,
+  "beta_hat": 0.3154968949462283,
+  "n": 1575
+ },
+ "T7 B1 permutation test: null rejection rate (CI includes 0.05 or below)": {
+  "pass": true,
+  "rate": 0.045,
+  "ci": [
+   0.020780422227004353,
+   0.08370268807585404
+  ]
+ },
+ "_meta": {
+  "all_pass": true,
+  "fold_sizes": {
+   "0": 107,
+   "1": 105,
+   "2": 103,
+   "3": 105,
+   "4": 105
+  }
+ }
+}

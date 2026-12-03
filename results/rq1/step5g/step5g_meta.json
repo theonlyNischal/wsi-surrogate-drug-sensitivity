@@ -1,0 +1,13 @@
+{
+  "code": {
+    "commit": "4cbbaa4",
+    "dirty": true
+  },
+  "targets": "Step 4 transductive",
+  "n_boot": 1000,
+  "seed": 42,
+  "orientation": "most loadings positive; high PC1 = higher target = less sensitive",
+  "er_classes": "Positive vs Negative; Unknown and Indeterminate excluded",
+  "pam50_note": "PAM50 is expression-derived, so its association is partly circular",
+  "rows": 16
+}

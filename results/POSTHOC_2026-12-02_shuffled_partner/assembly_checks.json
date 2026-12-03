@@ -1,0 +1,44 @@
+{
+ "M1_derangements_match_trainer": true,
+ "M2_prediction_rows_map_to_half_A_in_sub_order_and_run_id": true,
+ "M3a_saved_predictions_bitwise_identical_to_captured_sha256": true,
+ "M3b_block_identifiers_patient_order_fold_arm_seed_target_model_train_rep_shape_dtype": true,
+ "M3c_complete_coverage_360_blocks_per_combination_1440_total": true,
+ "M3d_recompute_within_documented_bound_1e-12_and_finite": true,
+ "M3_numerical_diagnostic_recompute_vs_locked_losses": {
+  "uni_selected": {
+   "blocks": 360,
+   "coverage_ok": true,
+   "loss_values": 75744,
+   "loss_values_differing": 21226,
+   "max_abs_diff": 1.7763568394002505e-15,
+   "all_finite": true
+  },
+  "uni_mean": {
+   "blocks": 360,
+   "coverage_ok": true,
+   "loss_values": 75744,
+   "loss_values_differing": 21006,
+   "max_abs_diff": 1.7763568394002505e-15,
+   "all_finite": true
+  },
+  "uni2h_selected": {
+   "blocks": 360,
+   "coverage_ok": true,
+   "loss_values": 75744,
+   "loss_values_differing": 21158,
+   "max_abs_diff": 1.7763568394002505e-15,
+   "all_finite": true
+  },
+  "uni2h_mean": {
+   "blocks": 360,
+   "coverage_ok": true,
+   "loss_values": 75744,
+   "loss_values_differing": 21158,
+   "max_abs_diff": 1.7763568394002505e-15,
+   "all_finite": true
+  }
+ },
+ "n_half_A": 525,
+ "n_partner_rows": 1575
+}

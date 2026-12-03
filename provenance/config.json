@@ -1,0 +1,35 @@
+{
+ "epochs": 100,
+ "batch": 64,
+ "n_tokens": 2048,
+ "temperature": 0.01,
+ "lr": 0.0001,
+ "end_lr": 1e-08,
+ "warmup_epochs": 5,
+ "warmup_start_factor": 1e-05,
+ "weight_decay": 0.01,
+ "dim": 1024,
+ "attn_hidden": 768,
+ "n_genes": 4999,
+ "pool_size": 735,
+ "rna": "minmax",
+ "seeds": [
+  1234,
+  1235,
+  1236
+ ],
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "rank_round_decimals": 2,
+ "precision": "fp32",
+ "tf32": false,
+ "deterministic_algorithms": true,
+ "sampling": "patient_balanced",
+ "tiles_train": "all_with_replacement",
+ "tiles_infer": "all"
+}

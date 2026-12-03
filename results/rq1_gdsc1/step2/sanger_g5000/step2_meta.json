@@ -1,0 +1,84 @@
+{
+  "code": {
+    "commit": "d12fe7d",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "file": "01_raw/tcga_brca/expression/TCGA.BRCA.sampleMap_HiSeqV2_PANCAN/HiSeqV2_PANCAN",
+      "sha256": "c4281daa064f74432182a8fdc5892ff003b03c97df1790f4b14356bceafc6eb7"
+    },
+    {
+      "file": "manifests/patient_manifest.csv",
+      "sha256": "54715dcb6655978b5dd0ba9bdac5ae13dab6e2014e0755df50e79f505b16729d"
+    }
+  ],
+  "step1_code": {
+    "commit": "60071c4",
+    "dirty": false
+  },
+  "folds": {
+    "n_folds": 5,
+    "seed": 42,
+    "stratify": "er_group",
+    "sizes": [
+      220,
+      220,
+      219,
+      219,
+      219
+    ],
+    "er_by_fold": {
+      "0": {
+        "Negative": 47,
+        "Positive": 162,
+        "other": 11
+      },
+      "1": {
+        "Negative": 47,
+        "Positive": 162,
+        "other": 11
+      },
+      "2": {
+        "Negative": 48,
+        "Positive": 161,
+        "other": 10
+      },
+      "3": {
+        "Negative": 48,
+        "Positive": 161,
+        "other": 10
+      },
+      "4": {
+        "Negative": 48,
+        "Positive": 161,
+        "other": 10
+      }
+    }
+  },
+  "scaling": "per gene z-score, ddof=0; SD=0 -> z=0",
+  "configs": {
+    "sanger_g5000": {
+      "panel": "sanger",
+      "n_lines": 399,
+      "n_candidate_genes": 16943,
+      "n_selected_genes": 5000,
+      "variance_cutoff": 1.347151333550081,
+      "selected_genes_constant_in_tcga": [],
+      "zero_sd_genes_per_fit": {
+        "celllines": 0,
+        "fold0": 0,
+        "fold1": 0,
+        "fold2": 0,
+        "fold3": 0,
+        "fold4": 0,
+        "transductive": 0
+      },
+      "pca_explained_variance_first3": [
+        0.102,
+        0.0732,
+        0.053
+      ]
+    }
+  }
+}

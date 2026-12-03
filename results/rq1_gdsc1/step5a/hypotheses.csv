@@ -1,0 +1,31 @@
+target,measure,drug_feature,spearman,ci_low,ci_high,n_drugs
+raw,LN_IC50,lines screened,0.0503,-0.0523,0.1553,402
+raw,LN_IC50,response SD,0.1034,0.0109,0.2030,402
+raw,LN_IC50,share extrapolated (LN_IC50 > max conc),-0.0622,-0.1578,0.0374,402
+raw,LN_IC50,"LN_IC50 SD, measured values only",0.0513,-0.0503,0.1439,392
+raw,LN_IC50,"knn accuracy, sanger_cv",0.3105,0.2206,0.3938,402
+raw,LN_IC50,"ridge accuracy, sanger_cv",0.3035,0.2105,0.3887,402
+raw,LN_IC50,"knn accuracy, merged_breast",0.1518,0.0452,0.2516,402
+raw,LN_IC50,"ridge accuracy, merged_breast",0.1062,0.0105,0.2071,402
+raw,AUC,lines screened,0.0354,-0.0682,0.1373,402
+raw,AUC,response SD,0.1963,0.1044,0.2906,402
+raw,AUC,share extrapolated (LN_IC50 > max conc),-0.2020,-0.2885,-0.1136,402
+raw,AUC,"knn accuracy, sanger_cv",0.4321,0.3479,0.5071,402
+raw,AUC,"ridge accuracy, sanger_cv",0.4321,0.3574,0.5092,402
+raw,AUC,"knn accuracy, merged_breast",0.2019,0.1047,0.2931,402
+raw,AUC,"ridge accuracy, merged_breast",0.0844,-0.0192,0.1864,402
+residual,LN_IC50,lines screened,0.0606,-0.0350,0.1673,402
+residual,LN_IC50,response SD,0.1783,0.0773,0.2670,402
+residual,LN_IC50,share extrapolated (LN_IC50 > max conc),-0.1283,-0.2228,-0.0261,402
+residual,LN_IC50,"LN_IC50 SD, measured values only",0.0975,-0.0095,0.2002,392
+residual,LN_IC50,"knn accuracy, sanger_cv",0.4023,0.3113,0.4913,402
+residual,LN_IC50,"ridge accuracy, sanger_cv",0.4033,0.3105,0.4896,402
+residual,LN_IC50,"knn accuracy, merged_breast",0.1928,0.1044,0.2916,402
+residual,LN_IC50,"ridge accuracy, merged_breast",0.1850,0.0834,0.2764,402
+residual,AUC,lines screened,0.0161,-0.0762,0.1165,402
+residual,AUC,response SD,0.2756,0.1908,0.3606,402
+residual,AUC,share extrapolated (LN_IC50 > max conc),-0.2442,-0.3372,-0.1567,402
+residual,AUC,"knn accuracy, sanger_cv",0.4670,0.3833,0.5437,402
+residual,AUC,"ridge accuracy, sanger_cv",0.4669,0.3837,0.5447,402
+residual,AUC,"knn accuracy, merged_breast",0.2243,0.1289,0.3124,402
+residual,AUC,"ridge accuracy, merged_breast",0.1555,0.0564,0.2516,402

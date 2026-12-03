@@ -1,0 +1,68 @@
+{
+ "sources_sha256": {
+  "results_A.json": "598febc00e08a5a933740990b8478ea0b6371138fe947d5fc35915aded525b38",
+  "results_B.json": "57455d4dc39491497c99ae500403db1e35bbaa9b8207c3e8f00a04b530f6d481",
+  "null_A_uni.npz": "ac60bfb1b926ccd570b819301a38475e26d47293499879fb344d3b72e5c41370",
+  "null_A_uni2h.npz": "11da909167f5581248224f0c1bd73dd852b364ca655e8c0de8dd72718bcc8afb",
+  "null_B_uni.npz": "00f102aedcf78de7e98c560d2eff4296fe22eaa41ea0dfc7cbd0cc942821ef5b",
+  "null_B_uni2h.npz": "c92419fa7db792b42fac4f97fb9655b210c7ecd07646ee426c0981552404448a"
+ },
+ "A1_uni": {
+  "stat": 0.1887,
+  "z": 33.0,
+  "reverse_stat": 0.0011,
+  "reverse_p": 0.428
+ },
+ "A1_uni2h": {
+  "stat": 0.2339,
+  "z": 34.7,
+  "reverse_stat": -0.0003,
+  "reverse_p": 0.519
+ },
+ "A3_uni": {
+  "observed_pct": 93.5,
+  "null_mean_pct": 59.6,
+  "null_95": [
+   57.3,
+   61.8
+  ]
+ },
+ "A3_uni2h": {
+  "observed_pct": 94.2,
+  "null_mean_pct": 58.5,
+  "null_95": [
+   56.3,
+   60.8
+  ]
+ },
+ "B1_uni_ER": {
+  "beta": 0.041,
+  "z": 2.0,
+  "p_holm": 0.0225
+ },
+ "B1_uni_PAM50": {
+  "beta": 0.057,
+  "z": 2.3,
+  "p_holm": 0.0194
+ },
+ "B1_uni_dist": {
+  "beta": 0.31,
+  "z": 14.4,
+  "p_holm": 0.0003
+ },
+ "B1_uni2h_ER": {
+  "beta": 0.111,
+  "z": 4.1,
+  "p_holm": 0.0004
+ },
+ "B1_uni2h_PAM50": {
+  "beta": 0.078,
+  "z": 2.5,
+  "p_holm": 0.006
+ },
+ "B1_uni2h_dist": {
+  "beta": 0.445,
+  "z": 16.0,
+  "p_holm": 0.0003
+ }
+}

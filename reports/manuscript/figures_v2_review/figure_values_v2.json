@@ -1,0 +1,312 @@
+{
+ "values": {
+  "fig3a_median_agreement_LN_IC50": 0.598,
+  "fig3a_median_agreement_AUC": 0.522,
+  "fig3b_participation_LN_IC50": [
+   4.78,
+   2.71,
+   3.0
+  ],
+  "fig3b_participation_AUC": [
+   21.26,
+   6.98,
+   6.01
+  ],
+  "fig3c_pc1_median_by_pam50": {
+   "Basal": -10.59,
+   "Her2": -4.57,
+   "Normal": -0.46,
+   "LumB": 4.71,
+   "LumA": 6.77
+  },
+  "fig4a_drugs_better": "178/178",
+  "fig4b_ridge_K1": {
+   "total": 0.307,
+   "general": 0.199,
+   "remainder": 0.108,
+   "share_general": 0.648
+  },
+  "fig4b_ridge_K3": {
+   "total": 0.307,
+   "general": 0.266,
+   "remainder": 0.041,
+   "share_general": 0.865
+  },
+  "fig4b_knn_K1": {
+   "total": 0.252,
+   "general": 0.183,
+   "remainder": 0.068,
+   "share_general": 0.728
+  },
+  "fig4b_knn_K3": {
+   "total": 0.252,
+   "general": 0.245,
+   "remainder": 0.006,
+   "share_general": 0.974
+  },
+  "fig4c_Released TANGLE checkpoint": {
+   "dmse": 0.307,
+   "ci": [
+    0.27,
+    0.345
+   ],
+   "top3_share": 0.865,
+   "exposure": "868 of 1,052"
+  },
+  "fig4c_Patient-disjoint encoders, UNI tiles": {
+   "dmse": 0.168,
+   "ci": [
+    0.135,
+    0.203
+   ],
+   "top3_share": 0.879,
+   "exposure": "none",
+   "seeds": [
+    0.171,
+    0.164,
+    0.169
+   ]
+  },
+  "fig4c_Patient-disjoint encoders, UNI2-h tiles": {
+   "dmse": 0.163,
+   "ci": [
+    0.129,
+    0.199
+   ],
+   "top3_share": 0.879,
+   "exposure": "none",
+   "seeds": [
+    0.165,
+    0.162,
+    0.162
+   ]
+  },
+  "fig4c_Mean-pooled UNI tiles (no slide model)": {
+   "dmse": 0.151,
+   "ci": [
+    0.124,
+    0.178
+   ],
+   "top3_share": 0.874,
+   "exposure": "none"
+  },
+  "fig5a_uni|main": {
+   "did": 0.135,
+   "ci": [
+    0.117,
+    0.154
+   ],
+   "folds": [
+    0.121,
+    0.141,
+    0.139,
+    0.122,
+    0.151
+   ],
+   "seeds": [
+    0.143,
+    0.138,
+    0.123
+   ],
+   "expected": "> 0",
+   "met": true,
+   "n_boot": 10000
+  },
+  "fig5a_uni|control_shuffled_vs_exposed": {
+   "did": 0.219,
+   "ci": [
+    0.191,
+    0.247
+   ],
+   "folds": [
+    0.182,
+    0.277,
+    0.272,
+    0.176,
+    0.187
+   ],
+   "seeds": [
+    0.23,
+    0.211,
+    0.215
+   ],
+   "expected": "> 0",
+   "met": true,
+   "n_boot": 10000
+  },
+  "fig5a_uni|control_disjoint_vs_shuffled": {
+   "did": -0.084,
+   "ci": [
+    -0.108,
+    -0.06
+   ],
+   "folds": [
+    -0.06,
+    -0.136,
+    -0.133,
+    -0.054,
+    -0.037
+   ],
+   "seeds": [
+    -0.087,
+    -0.073,
+    -0.092
+   ],
+   "expected": "\u2248 0",
+   "met": false,
+   "n_boot": 10000
+  },
+  "fig5a_uni2h|main": {
+   "did": 0.169,
+   "ci": [
+    0.148,
+    0.192
+   ],
+   "folds": [
+    0.161,
+    0.151,
+    0.191,
+    0.183,
+    0.161
+   ],
+   "seeds": [
+    0.174,
+    0.165,
+    0.17
+   ],
+   "expected": "> 0",
+   "met": true,
+   "n_boot": 10000
+  },
+  "fig5a_uni2h|control_shuffled_vs_exposed": {
+   "did": 0.291,
+   "ci": [
+    0.259,
+    0.325
+   ],
+   "folds": [
+    0.241,
+    0.374,
+    0.334,
+    0.252,
+    0.254
+   ],
+   "seeds": [
+    0.303,
+    0.288,
+    0.282
+   ],
+   "expected": "> 0",
+   "met": true,
+   "n_boot": 10000
+  },
+  "fig5a_uni2h|control_disjoint_vs_shuffled": {
+   "did": -0.121,
+   "ci": [
+    -0.152,
+    -0.092
+   ],
+   "folds": [
+    -0.08,
+    -0.223,
+    -0.143,
+    -0.069,
+    -0.093
+   ],
+   "seeds": [
+    -0.129,
+    -0.124,
+    -0.112
+   ],
+   "expected": "\u2248 0",
+   "met": false,
+   "n_boot": 10000
+  },
+  "fig5b_uni|disjoint|A": {
+   "mean": 0.54,
+   "min": 0.516,
+   "max": 0.583
+  },
+  "fig5b_uni|exposed|A": {
+   "mean": 0.658,
+   "min": 0.641,
+   "max": 0.699
+  },
+  "fig5b_uni|exposed_shuffled|A": {
+   "mean": 0.451,
+   "min": 0.397,
+   "max": 0.474
+  },
+  "fig5b_uni|disjoint|B": {
+   "mean": 0.537,
+   "min": 0.498,
+   "max": 0.57
+  },
+  "fig5b_uni|exposed|B": {
+   "mean": 0.542,
+   "min": 0.502,
+   "max": 0.57
+  },
+  "fig5b_uni|exposed_shuffled|B": {
+   "mean": 0.521,
+   "min": 0.479,
+   "max": 0.554
+  },
+  "fig5b_uni2h|disjoint|A": {
+   "mean": 0.539,
+   "min": 0.509,
+   "max": 0.594
+  },
+  "fig5b_uni2h|exposed|A": {
+   "mean": 0.682,
+   "min": 0.661,
+   "max": 0.718
+  },
+  "fig5b_uni2h|exposed_shuffled|A": {
+   "mean": 0.417,
+   "min": 0.37,
+   "max": 0.45
+  },
+  "fig5b_uni2h|disjoint|B": {
+   "mean": 0.533,
+   "min": 0.497,
+   "max": 0.59
+  },
+  "fig5b_uni2h|exposed|B": {
+   "mean": 0.537,
+   "min": 0.501,
+   "max": 0.581
+  },
+  "fig5b_uni2h|exposed_shuffled|B": {
+   "mean": 0.511,
+   "min": 0.467,
+   "max": 0.563
+  }
+ },
+ "sources_sha256": {
+  "outputs/rq1/step5a/agreement.csv": "dd27cae74f635fa59d0dcbf835f999d0b07a43ed652db07119ebdc8f02dcf461",
+  "outputs/verify/v02_cellline_corr/audit.csv": "aaf15c9a85e5c0e1184c62dcc80a43aa7827361b93edb44ecb227312fe8eaa82",
+  "outputs/rq1/step5g/pc1_scores.csv": "d61e19b9e8711a42f4373f10404da8eafdba8635ffc6cbcdbc31e32e506b0470",
+  "manifests/patient_covariates.csv": "2edb34a2edee3be8dad6c22435ee93df4fbaa19d7e6295d595aa6a0f1212655d",
+  "outputs/e3/step4/per_drug.csv": "7709eb6bc72f79ed8065bb67cf44d64ce1c226f36cfd7790460f500071bbdc07",
+  "outputs/e3/step4b/dmse_split.csv": "8e163a9a1b754f161e5d44641657c0a5f0f56321c0fe2e2f2b914cb3d99689cc",
+  "outputs/e3/step5_alt/released/dmse.csv": "356d86b317ad101748d8d2b513dea4de6cc2fba1df7ba8b62af9d7529591a80d",
+  "outputs/e3/step5_alt/released/dmse_split.csv": "b763161266c10712ac2dcfee59531662badc6a414c8c3aefcc4289e38388a2d1",
+  "outputs/ft_server_results/analysis/rq2_uni_selected/dmse.csv": "7c4b79862b408106d4c2b7571af48b50bd27471239addee964f3f5a59933a140",
+  "outputs/ft_server_results/analysis/rq2_uni_selected/dmse_split.csv": "77427aa3510297ddf91c1f795eea74a7a5f4618244359e85b809eed58ba4e47b",
+  "outputs/ft_server_results/analysis/rq2_uni_selected/dmse_by_seed.csv": "a75b04a558f9426cce83a92f665bc5137b33ecfc7d97ca876c3737200e55263d",
+  "outputs/ft_server_results/analysis/rq2_uni2h_selected/dmse.csv": "490eaebb6e3ae7538ec2a4a4b3e86d8cf88e5ef70ba7583818d05f6210b0f95a",
+  "outputs/ft_server_results/analysis/rq2_uni2h_selected/dmse_split.csv": "4265b75d0b0e168041d98549f82f435c6c1c729f98c9133bb801f7332b71efa7",
+  "outputs/ft_server_results/analysis/rq2_uni2h_selected/dmse_by_seed.csv": "4006cfe97c5cd253d1eb73d475f142579e5671d1aee70f430f62bcd7003edc3e",
+  "outputs/e3/step5_alt/meanpool_uni/dmse.csv": "ce9a63638fdddaa74a068017bb721974619868e8c2ee4676a8810144f0bf88a6",
+  "outputs/e3/step5_alt/meanpool_uni/dmse_split.csv": "ad6df1029585d1495d4dfac8a4e6a44c2b54522019b6ffd8c45b32aabc39d8ea",
+  "outputs/ft_server_results/analysis/uni_selected/did.csv": "8645c9e816748ff224d674b45b705db462d6e93fd368067e2facc3c4262f81df",
+  "outputs/ft_server_results/analysis/uni_selected/did_by_fold.csv": "4fcfd436b35ecd9f9ada680c0e843c7cbb2d426f1f6f509dce31473799009c21",
+  "outputs/ft_server_results/analysis/uni_selected/did_by_seed.csv": "a3c18ad0ba264673369de08462dcbfd11fdf023c65100250df767c13822a5301",
+  "outputs/ft_server_results/analysis/uni2h_selected/did.csv": "3457e0eba17fa46e8981d8a7e4a29286b70578844922982e3cf8745e205cdc53",
+  "outputs/ft_server_results/analysis/uni2h_selected/did_by_fold.csv": "1a1552df40ab6c8d67f64dbb94e9b9b6ed0781c07a1836683bbbf57e98016dbf",
+  "outputs/ft_server_results/analysis/uni2h_selected/did_by_seed.csv": "8b874310fa8177170e75ec6f198bcfc644774576fb4ab1b318b8a854dab3e8c0",
+  "outputs/ft_server_results/analysis/uni_selected/spearman.csv": "42be2beaaa1a3340d637134eed9067a7ad86371a6e9054ac1a0fb97de4704e26",
+  "outputs/ft_server_results/analysis/uni2h_selected/spearman.csv": "c8dd26d5a80230dca20966e4561e501d6e16fdd7fe432e558f771c4b6c8f4d41"
+ }
+}

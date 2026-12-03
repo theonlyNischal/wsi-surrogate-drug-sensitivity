@@ -1,0 +1,76 @@
+{
+  "code": {
+    "commit": "cd82a1b",
+    "dirty": false
+  },
+  "settings": {
+    "top_fraction": 0.1,
+    "pca_components": 50,
+    "bootstrap": 1000,
+    "seed": 42
+  },
+  "agreement_median": {
+    "merged | AUC | raw | transductive": {
+      "spearman": 0.453,
+      "top10_overlap": 0.255
+    },
+    "merged | AUC | residual | transductive": {
+      "spearman": 0.426,
+      "top10_overlap": 0.277
+    },
+    "merged | LN_IC50 | raw | transductive": {
+      "spearman": 0.478,
+      "top10_overlap": 0.264
+    },
+    "merged | LN_IC50 | residual | transductive": {
+      "spearman": 0.428,
+      "top10_overlap": 0.268
+    },
+    "sanger | AUC | raw | transductive": {
+      "spearman": 0.532,
+      "top10_overlap": 0.309
+    },
+    "sanger | AUC | residual | transductive": {
+      "spearman": 0.499,
+      "top10_overlap": 0.309
+    },
+    "sanger | LN_IC50 | raw | transductive": {
+      "spearman": 0.549,
+      "top10_overlap": 0.3
+    },
+    "sanger | LN_IC50 | residual | transductive": {
+      "spearman": 0.49,
+      "top10_overlap": 0.291
+    }
+  },
+  "agreement_max_abs_diff_fold_vs_transductive": 0.0041,
+  "support": {
+    "cellline_offspace_fraction_out_of_fold": [
+      0.25,
+      0.439,
+      0.668
+    ],
+    "patient_offspace_fraction": [
+      0.607,
+      0.779,
+      0.89
+    ],
+    "patients_above_cellline_p95": 965,
+    "spearman(disagreement_ln_ic50, best_match_sim)": -0.14,
+    "spearman(disagreement_ln_ic50, distance_to_lines)": 0.216,
+    "spearman(disagreement_ln_ic50, offspace_fraction)": -0.099,
+    "spearman(disagreement_auc, best_match_sim)": -0.054,
+    "spearman(disagreement_auc, distance_to_lines)": 0.325,
+    "spearman(disagreement_auc, offspace_fraction)": -0.191
+  },
+  "panels_median": {
+    "AUC | knn | raw": 0.678,
+    "AUC | knn | residual": 0.642,
+    "AUC | ridge | raw": 0.777,
+    "AUC | ridge | residual": 0.767,
+    "LN_IC50 | knn | raw": 0.707,
+    "LN_IC50 | knn | residual": 0.663,
+    "LN_IC50 | ridge | raw": 0.793,
+    "LN_IC50 | ridge | residual": 0.758
+  }
+}

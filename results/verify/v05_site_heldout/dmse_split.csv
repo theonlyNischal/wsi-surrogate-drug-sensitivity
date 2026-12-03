@@ -1,0 +1,9 @@
+representation,constructor,measure,K,dmse_total,dmse_general,dmse_rest,share_general
+released,ridge,LN_IC50,1,0.3026,0.19858,0.10402,0.65624
+released,ridge,LN_IC50,3,0.3026,0.26298,0.039627,0.86904
+released,knn,LN_IC50,1,0.24456,0.17867,0.065889,0.73058
+released,knn,LN_IC50,3,0.24456,0.23954,0.005019,0.97948
+meanpool_uni,ridge,LN_IC50,1,0.10399,0.074597,0.02939,0.71737
+meanpool_uni,ridge,LN_IC50,3,0.10399,0.10005,0.0039379,0.96213
+meanpool_uni,knn,LN_IC50,1,0.070276,0.062336,0.0079401,0.88702
+meanpool_uni,knn,LN_IC50,3,0.070276,0.075978,-0.0057024,1.0811

@@ -1,0 +1,79 @@
+{
+  "code": {
+    "source": "git",
+    "commit": "fc38550253867cc8df28002c1217451900abd462",
+    "clean": true
+  },
+  "encoder": "uni2h",
+  "representation": "mean",
+  "programme": "FT RQ2 (disjoint)",
+  "runs": [
+    "uni2h_disjoint_f0_s1234",
+    "uni2h_disjoint_f1_s1234",
+    "uni2h_disjoint_f2_s1234",
+    "uni2h_disjoint_f3_s1234",
+    "uni2h_disjoint_f4_s1234",
+    "uni2h_disjoint_f0_s1235",
+    "uni2h_disjoint_f1_s1235",
+    "uni2h_disjoint_f2_s1235",
+    "uni2h_disjoint_f3_s1235",
+    "uni2h_disjoint_f4_s1235",
+    "uni2h_disjoint_f0_s1236",
+    "uni2h_disjoint_f1_s1236",
+    "uni2h_disjoint_f2_s1236",
+    "uni2h_disjoint_f3_s1236",
+    "uni2h_disjoint_f4_s1236"
+  ],
+  "n_patients": 1052,
+  "n_boot": 10000,
+  "seed": 42,
+  "random_stream": "one shared draw set per call, fresh default_rng(42), patients resampled with replacement (not stratified), shared across comparisons",
+  "embeddings_sha256": {
+    "uni2h_disjoint_f0_s1234": "dbd652c0da236d2a4fa44e188a7e1319e7c12432a0f8284831d3e93e5159cf10",
+    "uni2h_disjoint_f1_s1234": "074b5a36f6e081abce5a82aa1bfc0a17168de748f49e1f22f0987be5e1d23ac6",
+    "uni2h_disjoint_f2_s1234": "bbf88b861e7a070f581d69f2aed78e3fca7fe73c22e376897613ac0f322771dc",
+    "uni2h_disjoint_f3_s1234": "807be18d5c974b987b730f7cf60ce7eb26ed7647eee2a5400fe932ea0dbf41d5",
+    "uni2h_disjoint_f4_s1234": "343cb083843c494506ddf122cbe0f95e04bec77e8b707c3aa505a889e6d64e34",
+    "uni2h_disjoint_f0_s1235": "611a479c5cb93c7e90ffbe910c5927efaef3aee7b929592aefea7a66e4232d28",
+    "uni2h_disjoint_f1_s1235": "02f6c349dd28ffed9501b3e599700612335b1243b9098d8018c85fd1f522ac9b",
+    "uni2h_disjoint_f2_s1235": "a28bf97e8f6aecd0dcb47dba934ed11828cc56a01e2b1749a914dbde988ef055",
+    "uni2h_disjoint_f3_s1235": "7cdaaa4097e9b4527ecc8ab32311721d043d1c0997ca7933250d72a17c2aa5c3",
+    "uni2h_disjoint_f4_s1235": "2fb23e84ab3170c1a36d8d4443606f8c9696a7efd93b15be80e78a161e53fc42",
+    "uni2h_disjoint_f0_s1236": "cb3fa1824d327f152f7b2527b77f19610525b100fd662fbedecd11ea1d8bf8ef",
+    "uni2h_disjoint_f1_s1236": "a1e3a91d11a3b15f3e475c4b7bd992a47e836a6d5868ae3e11a51cda1151e2d9",
+    "uni2h_disjoint_f2_s1236": "9daa0a0d69e85a21a627468eb58f96e34d52de5ce6a350683d1224c8170d2f0c",
+    "uni2h_disjoint_f3_s1236": "b9574c2a7dd65df264820a1cb0be72f9f29dbe1446afdc75349a156422140d9c",
+    "uni2h_disjoint_f4_s1236": "c3c42fb0a8147f8d8549d85e539eb875dbaa15bc8951719d61b743a43088875f"
+  },
+  "primary": {
+    "dmse": 0.16055509678281094,
+    "ci95": [
+      0.12668002323260913,
+      0.19612683372123613
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178,
+    "pre_specified_reading": "gain persists without exposure (CI excludes 0)"
+  },
+  "released_checkpoint_reference_descriptive_only": {
+    "dmse": 0.30708,
+    "ci95": [
+      0.26977,
+      0.34523
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178
+  },
+  "historical_capped_disjoint_reference": {
+    "dmse": 0.1694,
+    "ci95": [
+      0.1338,
+      0.2037
+    ],
+    "n_drugs_combined_better": 178,
+    "n_drugs": 178,
+    "pre_specified_reading": "gain persists without exposure (CI excludes 0)"
+  },
+  "note": "released-vs-disjoint is not a causal estimate of exposure; FT vs historical differ in hardware, precision, sampling and tile coverage",
+  "runtime_s": 1866
+}
