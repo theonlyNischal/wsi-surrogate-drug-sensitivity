@@ -70,3 +70,14 @@ Each script states its inputs, outputs and run command in its header.
 - **Internal references:** some code comments refer to an internal project log and to internal reviews. Those documents are not part of this release.
 - **Exploratory tool:** `explorer.py` is not needed for any reported result.
 - **Default data root:** `/mnt/d/WSI_DRUG` is the scripts' default; set `WSI_DRUG_ROOT` to override it.
+
+## Version 1.1.0 (archive of the extended supplementary material)
+
+Version 1.1.0 adds documentation only; code, results and provenance are unchanged from v1.0.0.
+
+| Path | Contents |
+|---|---|
+| `docs/extended_supplement/` | The comprehensive supplementary material of the reference version of the manuscript (PDF): complete secondary tables, implementation and verification details, and the execution record |
+| `docs/reproducibility_map.md` | For every reported result: script and output file (Extended Table S22) |
+| `docs/verification_and_execution_record.md` | The verification and execution records of the 90-run full-tile experiment |
+| `docs/ARCHIVE_MAP.md` | Where each item that is not printed in the submitted article or its supplement is found here |
